@@ -1,0 +1,13 @@
+{
+  "actor": "arjun_code/x-twitter-account-origin-scraper",
+  "input": {
+    "screenNames": [
+      "https://x.com/apify"
+    ]
+  },
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.02
+  },
+  "waitSecs": 30
+}

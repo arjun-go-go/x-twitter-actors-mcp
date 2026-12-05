@@ -4,19 +4,11 @@
 
 Export followers, find creators, collect retweeters and quotes, explore Communities and Lists, or monitor changes. This project provides an installable Skill, client setup guides, and small examples with real output.
 
-**[Create an Apify account](docs/apify-account-and-auth.md) · [Start with an example](#choose-a-task) · [Connect your agent](docs/getting-started.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)**
+**[Try on Apify](#choose-a-task) · [Use with an AI agent](docs/getting-started.md)**
+
+[Create an Apify account](docs/apify-account-and-auth.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)
 
 > Disclosure: these Actors are published by Arjun (`arjun_code`). The guide and Skill are open source; Actor runs use your own Apify account and each Actor's current pricing. Start with a small sample and check the pricing page. You do not need to provide X login cookies or an official X API key for these examples.
-
-## Choose a task
-
-| I want to… | Worked example | Open a public Task |
-| --- | --- | --- |
-| Export a public account's followers | [10 followers of OpenAI](examples/export-followers/README.md) | [Export X Followers to CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
-| Find accounts in a particular field | [5 results for AI researcher](examples/find-creators/README.md) | [Find Influencers and Creators](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
-| Find who retweeted or quoted a post | [Small retweeter and quote-author export](examples/collect-post-engagement/README.md) | [Export Retweeters and Quote Authors](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
-
-Public Tasks open editable presets in Apify. Review their inputs and the Actor's pricing before starting; their presets can differ from the worked examples. You can also use an agent through MCP below.
 
 ## What the output looks like
 
@@ -35,6 +27,21 @@ The sample files record a particular collection time. Live results can change. T
 ### From a request to a CSV, with a real agent
 
 In the [recorded Codex example](examples/agent-people-search/README.md), the request named a goal, not an Actor. Codex read the Skill, selected People Search, inspected its schema and pricing, ran one small query, read the dataset, and exported 3 profiles as [CSV](examples/agent-people-search/creators.csv) and [JSON](examples/agent-people-search/creators.json). The example includes the actual prompt, tool calls, run ID, and timings.
+
+## Choose a task
+
+| I want to… | Worked example | Try on Apify |
+| --- | --- | --- |
+| Export a public account's followers | [10 followers of OpenAI](examples/export-followers/README.md) | [Export X Followers to CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
+| Find accounts in a particular field | [5 results for AI researcher](examples/find-creators/README.md) | [Find Influencers and Creators](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
+| Find who retweeted or quoted a post | [Small retweeter and quote-author export](examples/collect-post-engagement/README.md) | [Export Retweeters and Quote Authors](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
+| Read X-reported account background | [Account country, source, and username changes](examples/check-account-origin/README.md) | [Check Account Origin](https://apify.com/arjun_code/x-twitter-account-origin-scraper/examples/find-x-account-origin-from-profile-url) |
+| Understand an authorized email lookup | [Real no-match response using a demo address](examples/email-lookup/README.md) | [Email Lookup Actor](https://apify.com/arjun_code/x-twitter-email-lookup) |
+| Export replies with authors and context | [20 saved replies, 5-row preview](examples/collect-replies/README.md) | [Collect Replies for Customer Feedback](https://apify.com/arjun_code/x-twitter-replies-scraper/examples/export-x-reply-thread-context) |
+
+Public Tasks open editable presets in Apify. Review their inputs and the Actor's pricing before starting; their presets can differ from the worked examples. You can also use an agent through MCP below.
+
+The Email Lookup link opens the Actor page. Use the example's demonstration JSON or your own authorized input when starting a run. Its published sample contains a no-match status, with no personal email associations.
 
 ## Quick start
 
@@ -85,7 +92,7 @@ You can also use the [exact JSON input and MCP calls](examples/export-followers/
 | Lists | Keyword search, List details, members/subscribers |
 | Monitoring | Post performance, profile and username changes |
 
-[Choose an Actor by task](catalog/README.md). The catalog covers the published collection. Three direct MCP examples and one real Codex agent workflow document the paths exercised for this release.
+[Choose an Actor by task](catalog/README.md). Six Actor examples and one real Codex agent workflow include observed results and run records. Collection dates distinguish fresh runs from reused historical snapshots.
 
 ## Pricing and results
 

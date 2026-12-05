@@ -1,0 +1,26 @@
+{
+  "actor": "arjun_code/x-twitter-account-origin-scraper",
+  "run_id": "gkeBJYSk3VRsXgsdx",
+  "run_url": "https://console.apify.com/actors/runs/gkeBJYSk3VRsXgsdx",
+  "status": "SUCCEEDED",
+  "started_at": "2026-11-27T06:45:50.773Z",
+  "finished_at": "2026-11-27T06:45:57.230Z",
+  "actor_runtime_seconds": 6.269,
+  "dataset_id": "vyqwVH1MtEt8P5Ek6",
+  "dataset_item_count": 1,
+  "sample_item_count": 1,
+  "sample_status_counts": {
+    "success": 1
+  },
+  "dataset_read_arguments": {
+    "datasetId": "vyqwVH1MtEt8P5Ek6",
+    "limit": 1,
+    "fields": "status,requested_screen_name,user_id,screen_name,name,profile_url,account_based_in,account_source,account_created_at,username_changes_count,username_last_changed_at,location,website_url"
+  },
+  "schema_and_pricing_checked_on": "2026-12-05",
+  "dataset_read_on": "2026-12-05",
+  "reused_existing_run": true,
+  "execution_path": "Existing Apify batch Run; run and dataset read via official remote MCP",
+  "client_ui_exercised": false,
+  "source_build_id": "2NdHU2h6sA1CtavXh"
+}

@@ -4,17 +4,9 @@
 
 本仓库提供可安装的 Skill、客户端连接说明和真实结果示例，覆盖当前公开的 24 个 X 相关 Actors。
 
-**[English](README.md) · [注册与授权](docs/apify-account-and-auth.zh-CN.md) · [全部工具目录](catalog/README.md) · [连接步骤](docs/getting-started.md)**
+**[在 Apify 试跑](#从一个小样例开始) · [在 Agent 中使用](docs/getting-started.md)**
 
-## 从一个小样例开始
-
-| 目标 | 示例 | 直接打开公开 Task |
-| --- | --- | --- |
-| 导出账号粉丝 | [OpenAI 的10条粉丝资料](examples/export-followers/README.md) | [导出 X 粉丝到 CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
-| 按领域找账号 | [AI researcher 的5条搜索结果](examples/find-creators/README.md) | [寻找创作者和影响者](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
-| 查看推文传播参与者 | [小批量转推与引用作者](examples/collect-post-engagement/README.md) | [导出转推与引用作者](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
-
-Task 是已经保存好参数的任务模板，打开后可在 Apify 中修改并执行。执行前查看预设输入和 Actor 价格；模板参数可能与仓库里的示例不同。也可以按下面的步骤通过 Agent 调用。
+[English](README.md) · [注册与授权](docs/apify-account-and-auth.zh-CN.md) · [全部工具目录](catalog/README.md)
 
 ## 真实结果预览
 
@@ -33,6 +25,21 @@ Task 是已经保存好参数的任务模板，打开后可在 Apify 中修改�
 ### 真实 Agent：从需求到 CSV
 
 [查看 Codex 实际执行示例](examples/agent-people-search/README.md)：只给出搜索目标，由 Codex 读取 Skill、选择 People Search、查看 Schema 与价格、执行一次查询、读取 Dataset，最后导出 3 条真实资料的 [CSV](examples/agent-people-search/creators.csv) 和 [JSON](examples/agent-people-search/creators.json)。示例附有实际提示词、工具调用、Run ID 和耗时。
+
+## 从一个小样例开始
+
+| 目标 | 示例 | 在 Apify 试跑 |
+| --- | --- | --- |
+| 导出账号粉丝 | [OpenAI 的10条粉丝资料](examples/export-followers/README.md) | [导出 X 粉丝到 CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
+| 按领域找账号 | [AI researcher 的5条搜索结果](examples/find-creators/README.md) | [寻找创作者和影响者](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
+| 查看推文传播参与者 | [小批量转推与引用作者](examples/collect-post-engagement/README.md) | [导出转推与引用作者](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
+| 查看 X 提供的账号背景 | [账号地区、来源和用户名变更](examples/check-account-origin/README.md) | [查看账号来源](https://apify.com/arjun_code/x-twitter-account-origin-scraper/examples/find-x-account-origin-from-profile-url) |
+| 理解授权邮箱查询的返回结果 | [演示地址的真实无匹配结果](examples/email-lookup/README.md) | [Email Lookup Actor](https://apify.com/arjun_code/x-twitter-email-lookup) |
+| 导出评论作者和讨论上下文 | [原运行 20 条，展示其中 5 条](examples/collect-replies/README.md) | [收集评论用于反馈研究](https://apify.com/arjun_code/x-twitter-replies-scraper/examples/export-x-reply-thread-context) |
+
+Task 是已经保存好参数的任务模板，打开后可在 Apify 中修改并执行。执行前查看预设输入和 Actor 价格；模板参数可能与仓库里的示例不同。也可以按下面的步骤通过 Agent 调用。
+
+Email Lookup 链接打开 Actor 页面，开始运行时可使用示例中的演示 JSON，或换成你自己的、获得授权的输入。公开样例为真实的无匹配状态，不含个人邮箱关联数据。各示例标明采集日期，并区分本次运行与复用的历史快照。
 
 ## 使用方法
 

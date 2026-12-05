@@ -1,0 +1,8 @@
+[
+  {
+    "status": "not_found",
+    "input_type": "email",
+    "requested_value": "mcp-demo-20261205@example.com",
+    "message": "No associated X account was found for this email address."
+  }
+]

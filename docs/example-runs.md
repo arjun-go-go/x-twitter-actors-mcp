@@ -8,12 +8,17 @@ The first three examples were executed on 2026-12-05 through the official Apify 
 | [People Search](../examples/find-creators/README.md) | SUCCEEDED | 5 | 7.893s | `mR1aHmpG5f5WzmPRR` |
 | [Retweeters & Quotes](../examples/collect-post-engagement/README.md) | SUCCEEDED | 10 | 8.239s | `1SzukgXcycnCCaSvF` |
 | [Codex chooses an Actor and exports CSV](../examples/agent-people-search/README.md) | SUCCEEDED | 3 | 7.914s | `dpqMH3wd2yJTPTOtI` |
+| [Account Origin](../examples/check-account-origin/README.md), collected Nov 27 | SUCCEEDED | 1 | 6.269s | `gkeBJYSk3VRsXgsdx` |
+| [Email Lookup no-match](../examples/email-lookup/README.md), collected Dec 5 | SUCCEEDED | 1 status row | 3.040s | `5gHnyUv7wIGHDLebg` |
+| [Replies](../examples/collect-replies/README.md), collected Nov 28 | SUCCEEDED | 20; 5 in the sample | 4.662s | `nwqEVY1UlWsZvds86` |
 
 The engagement example requested up to 5 retweeter profiles and 5 quote-post authors. See its run summary for the observed interaction-type counts.
 
-All 28 saved rows had `status: success`. The samples preserve actual returned values. Actor runtime is reported by Apify and does not include client startup, authorization, or all MCP/network latency; these small runs are not a performance benchmark.
+The first four rows of the table contain 28 records, all with `status: success`. Account Origin and Replies add successful source records from existing runs. Email Lookup returned one `not_found` row: the Run succeeded, and the lookup found no association for the demonstration address. The samples preserve actual returned values. Actor runtime is reported by Apify and does not include client startup, authorization, or all MCP/network latency; these small runs are not a performance benchmark.
 
-The three direct MCP examples and the Codex example each started one Actor run: four total. Catalog preparation and public Task verification only read metadata. The runtime limit was 180 seconds and the selected pay-per-event cap was $0.05 for each example; these limits are not quoted fees.
+The original three direct MCP examples and the Codex example each started one Actor run. The Email Lookup example added one small run. Account Origin and Replies reused their existing November runs and re-read their datasets through MCP on December 5; no new collection was started for those two examples. Catalog preparation and public Task verification only read metadata. Original examples selected a 180-second timeout and a $0.05 charge cap. The three added example call files select 180 seconds and $0.02; caps are not quoted fees or substitutes for Actor collection limits.
+
+Current input schemas and pricing were checked for the three added Actors on December 5. The historical collection dates and source build IDs are recorded with the samples. In particular, the reused Account Origin run belongs to an earlier build; its sample is not a new test of the current default build.
 
 The MCP tool list exposed `fetch-actor-details`, `call-actor`, `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, and `abort-actor-run`. The Followers example also explicitly queried its completed run through `get-actor-run`.
 
@@ -25,13 +30,15 @@ The run used Bearer authorization from a process environment variable. This veri
 
 ## Existing public Tasks
 
-Three existing Tasks were verified as public on 2026-12-05, including their preset inputs and public pages. No new Task run was started for that check:
+Five existing Tasks were verified as public on 2026-12-05, including their preset inputs and public pages. No new Task run was started for that check:
 
 | Public Task | Preset |
 | --- | --- |
 | [Export X Followers to CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) | Up to 10 followers of `OpenAI` |
 | [Find Influencers and Creators on X](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) | `AI creator` and `fintech influencer`, up to 10 profiles per query |
 | [Export X Retweeters and Quote Authors Together](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) | One Elon Musk post, up to 5 retweeters and 5 quote authors |
+| [Check X Account Origin from a Profile Link](https://apify.com/arjun_code/x-twitter-account-origin-scraper/examples/find-x-account-origin-from-profile-url) | One account, `https://x.com/apify` |
+| [Collect X Post Replies for Customer Feedback](https://apify.com/arjun_code/x-twitter-replies-scraper/examples/export-x-reply-thread-context) | One Alexandr Wang post, up to 20 replies, original-post context enabled |
 
 These preset inputs can differ from the recorded examples. Review the input and current Actor pricing before starting a Task under your account.
 

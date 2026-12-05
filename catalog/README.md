@@ -6,7 +6,7 @@ The installable Skill includes the [machine-readable catalog](../skills/x-twitte
 
 The input-name lists are navigation hints from the preparation snapshot. Fetch the current input schema and pricing through `fetch-actor-details` before constructing a new run.
 
-Three worked examples include real MCP runs. Other entries are catalog references, not claims that every client and mode has been exercised.
+Six Actor examples include observed outputs and run records, plus a separate real Codex agent workflow. Some examples reuse dated runs and read their datasets through MCP. Other entries are catalog references, not claims that every client and mode has been exercised.
 
 ## Accounts & audiences
 
@@ -16,8 +16,8 @@ Three worked examples include real MCP runs. Other entries are catalog reference
 | [X (Twitter) Similar Accounts Finder — No Login](https://apify.com/arjun_code/x-twitter-similar-accounts-finder) | Find accounts X recommends as similar to an existing account. | Catalog reference |
 | [X Followers & Following Scraper — At Scale](https://apify.com/arjun_code/x-twitter-followers-followings-scraper) | Export available followers or following profiles for specified accounts. | [Worked example](../examples/export-followers/README.md) |
 | [X (Twitter) Mutual Follow & Relationship Checker](https://apify.com/arjun_code/x-twitter-follow-relationship-checker) | Check mutual, one-way, or no-follow relationships between two accounts. | Catalog reference |
-| [X / Twitter Account Origin Intelligence](https://apify.com/arjun_code/x-twitter-account-origin-scraper) | Read X-reported account-region, source, and username-change indicators. | Catalog reference |
-| [X (Twitter) Email Lookup & Profile Finder](https://apify.com/arjun_code/x-twitter-email-lookup) | Look up available username-email associations in either direction for record matching. | Catalog reference |
+| [X / Twitter Account Origin Intelligence](https://apify.com/arjun_code/x-twitter-account-origin-scraper) | Read X-reported account-region, source, and username-change indicators. | [Worked example](../examples/check-account-origin/README.md) |
+| [X (Twitter) Email Lookup & Profile Finder](https://apify.com/arjun_code/x-twitter-email-lookup) | Look up authorized username-email associations in either direction for record matching. | [Real no-match example](../examples/email-lookup/README.md) |
 | [X (Twitter) Affiliates & Creator Subscriptions](https://apify.com/arjun_code/x-twitter-affiliates-subscriptions) | Collect available affiliated accounts and creator-subscription information. | Catalog reference |
 
 ## Posts & content
@@ -34,7 +34,7 @@ Three worked examples include real MCP runs. Other entries are catalog reference
 
 | Actor | Use it for | Example |
 | --- | --- | --- |
-| [X (Twitter) Replies Scraper — Comments & Threads](https://apify.com/arjun_code/x-twitter-replies-scraper) | Collect visible replies and thread context for a post. | Catalog reference |
+| [X (Twitter) Replies Scraper — Comments & Threads](https://apify.com/arjun_code/x-twitter-replies-scraper) | Collect visible replies and thread context for a post. | [Worked example](../examples/collect-replies/README.md) |
 | [X (Twitter) Retweeters & Quote Tweets Scraper](https://apify.com/arjun_code/x-twitter-retweeters-scraper) | Export available retweeter profiles, quote-post authors, and visible quote content. | [Worked example](../examples/collect-post-engagement/README.md) |
 | [X (Twitter) Tweet Engagers & Audience Overlap](https://apify.com/arjun_code/x-twitter-tweet-engagers) | Collect post-engagement accounts and available audience-overlap information. | Catalog reference |
 | [X (Twitter) Retweet Checker — Bulk Account Check](https://apify.com/arjun_code/x-twitter-retweet-checker) | Check whether specified accounts retweeted a specified post. | Catalog reference |

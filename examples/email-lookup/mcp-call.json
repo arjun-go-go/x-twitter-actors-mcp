@@ -1,0 +1,13 @@
+{
+  "actor": "arjun_code/x-twitter-email-lookup",
+  "input": {
+    "emails": [
+      "mcp-demo-20261205@example.com"
+    ]
+  },
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.02
+  },
+  "waitSecs": 30
+}

@@ -1,0 +1,25 @@
+{
+  "actor": "arjun_code/x-twitter-email-lookup",
+  "run_id": "5gHnyUv7wIGHDLebg",
+  "run_url": "https://console.apify.com/actors/runs/5gHnyUv7wIGHDLebg",
+  "status": "SUCCEEDED",
+  "started_at": "2026-12-05T12:40:42.710Z",
+  "finished_at": "2026-12-05T12:40:45.897Z",
+  "actor_runtime_seconds": 3.04,
+  "dataset_id": "23FfBHWbeZawzUv4A",
+  "dataset_item_count": 1,
+  "sample_item_count": 1,
+  "sample_status_counts": {
+    "not_found": 1
+  },
+  "dataset_read_arguments": {
+    "datasetId": "23FfBHWbeZawzUv4A",
+    "limit": 1,
+    "fields": "status,input_type,requested_value,message"
+  },
+  "schema_and_pricing_checked_on": "2026-12-05",
+  "dataset_read_on": "2026-12-05",
+  "reused_existing_run": false,
+  "execution_path": "Official Apify remote MCP / Streamable HTTP, using a JSON-RPC client",
+  "client_ui_exercised": false
+}

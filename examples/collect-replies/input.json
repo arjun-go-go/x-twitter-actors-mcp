@@ -1,0 +1,8 @@
+{
+  "tweets": [
+    "https://x.com/alexandr_wang/status/2100256876072210517"
+  ],
+  "maxRepliesPerTweet": 20,
+  "includeSourcePost": true,
+  "includeRawReply": false
+}

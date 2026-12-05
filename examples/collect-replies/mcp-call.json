@@ -1,0 +1,16 @@
+{
+  "actor": "arjun_code/x-twitter-replies-scraper",
+  "input": {
+    "tweets": [
+      "https://x.com/alexandr_wang/status/2100256876072210517"
+    ],
+    "maxRepliesPerTweet": 20,
+    "includeSourcePost": true,
+    "includeRawReply": false
+  },
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.02
+  },
+  "waitSecs": 30
+}

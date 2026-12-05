@@ -75,6 +75,8 @@ Input names: `screenNames`, `userIds`.
 
 [Actor and documentation](https://apify.com/arjun_code/x-twitter-account-origin-scraper) · [Current pricing](https://apify.com/arjun_code/x-twitter-account-origin-scraper/pricing)
 
+Small starting input: `{"screenNames":["https://x.com/apify"]}`. [Real account-origin example and run record](https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/check-account-origin).
+
 ## X (Twitter) Email Lookup & Profile Finder
 
 Actor: `arjun_code/x-twitter-email-lookup`
@@ -84,6 +86,8 @@ Look up available username-email associations in either direction for record mat
 Input names: `usernames`, `emails`.
 
 [Actor and documentation](https://apify.com/arjun_code/x-twitter-email-lookup) · [Current pricing](https://apify.com/arjun_code/x-twitter-email-lookup/pricing)
+
+Use your own input or one you have permission to process. A demonstration input is `{"emails":["mcp-demo-20261205@example.com"]}`. The [real no-match example](https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/email-lookup) shows how to preserve `status` and `message` when no association is found; it does not claim a successful profile match.
 
 ## X (Twitter) Affiliates & Creator Subscriptions
 

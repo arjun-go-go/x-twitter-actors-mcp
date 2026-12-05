@@ -12,6 +12,8 @@ Input names: `tweets`, `maxRepliesPerTweet`, `includeSourcePost`, `includeRawRep
 
 [Actor and documentation](https://apify.com/arjun_code/x-twitter-replies-scraper) · [Current pricing](https://apify.com/arjun_code/x-twitter-replies-scraper/pricing)
 
+The [worked reply example](https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/collect-replies) includes input for 20 replies, five selected source rows, and the actual run record. Reply authors are under `author`; reply counters are under `metrics`; parent relationships are under `in_reply_to`. With `includeSourcePost`, original-post context is under `source_post`. For nested Dataset output, request top-level objects and set `flatten: false`.
+
 ## X (Twitter) Retweeters & Quote Tweets Scraper
 
 Actor: `arjun_code/x-twitter-retweeters-scraper`

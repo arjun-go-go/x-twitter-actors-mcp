@@ -1,0 +1,27 @@
+{
+  "actor": "arjun_code/x-twitter-replies-scraper",
+  "run_id": "nwqEVY1UlWsZvds86",
+  "run_url": "https://console.apify.com/actors/runs/nwqEVY1UlWsZvds86",
+  "status": "SUCCEEDED",
+  "started_at": "2026-11-28T15:37:45.187Z",
+  "finished_at": "2026-11-28T15:37:49.965Z",
+  "actor_runtime_seconds": 4.662,
+  "dataset_id": "LLCsaiY3qdaRrap6c",
+  "dataset_item_count": 20,
+  "sample_item_count": 5,
+  "sample_status_counts": {
+    "success": 5
+  },
+  "dataset_read_arguments": {
+    "datasetId": "LLCsaiY3qdaRrap6c",
+    "limit": 5,
+    "fields": "status,source_tweet_id,source_tweet_url,reply_tweet_id,reply_tweet_url,reply_text,reply_created_at,reply_language,is_direct_reply,author,in_reply_to,metrics,source_post",
+    "flatten": false
+  },
+  "schema_and_pricing_checked_on": "2026-12-05",
+  "dataset_read_on": "2026-12-05",
+  "reused_existing_run": true,
+  "execution_path": "Existing Apify batch Run; run and dataset read via official remote MCP",
+  "client_ui_exercised": false,
+  "source_build_id": "2jHbnq3a6nd15w8SG"
+}
