@@ -10,6 +10,8 @@ New to Apify? Follow the [account and authorization guide](apify-account-and-aut
 
 Start with [10 follower profiles](../examples/export-followers/README.md), [5 people-search results](../examples/find-creators/README.md), or [a small engagement export](../examples/collect-post-engagement/README.md). The [catalog](../catalog/README.md) explains the other tasks.
 
+Each example links to an existing public Task with editable inputs. For the complete agent path, see [Codex choosing an Actor and exporting 3 profiles](../examples/agent-people-search/README.md), with its actual prompt, MCP calls, and output files.
+
 ## Connect and authorize
 
 Use the [Claude Code guide](clients/claude-code.md) or [Codex guide](clients/codex.md). For another MCP client, use [Apify's configurator](https://mcp.apify.com/).

@@ -1,0 +1,183 @@
+[
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "891077171673931776",
+    "screen_name": "berkeley_ai",
+    "profile_url": "https://x.com/berkeley_ai",
+    "name": "Berkeley AI Research",
+    "description": "We're graduate students, postdocs, faculty and scientists at the cutting edge of artificial intelligence research.",
+    "description_entities": {
+      "description": {},
+      "url": {
+        "urls": [
+          {
+            "display_url": "bair.berkeley.edu",
+            "expanded_url": "http://bair.berkeley.edu/",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/h9tAyYG2Q0"
+          }
+        ]
+      }
+    },
+    "profile_description_language": "en",
+    "grok_translation_available": false,
+    "grok_translated_bio": "",
+    "grok_source_language": "",
+    "grok_destination_language": "",
+    "location": "Berkeley, CA",
+    "created_at": "2017-07-28T23:25:27Z",
+    "followers_count": 304949,
+    "friends_count": 500,
+    "favourites_count": 800,
+    "tweets_count": 1786,
+    "media_count": 49,
+    "verified": false,
+    "verified_type": "",
+    "is_blue_verified": true,
+    "protected": false,
+    "possibly_sensitive": false,
+    "profile_interstitial_type": "",
+    "can_media_tag": true,
+    "account_label": null,
+    "professional_type": "",
+    "professional_categories": [],
+    "affiliation_name": "",
+    "affiliation_url": "",
+    "affiliation_badge_url": "",
+    "pinned_tweet_ids": [],
+    "profile_image_shape": "Circle",
+    "subscription_eligible": false,
+    "bio_urls": [],
+    "bio_mentions": [],
+    "bio_hashtags": [],
+    "website_url": "http://bair.berkeley.edu/",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/891079469594587138/c_bnAh4o_normal.jpg",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/891077171673931776/1501285360"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "808051518242979841",
+    "screen_name": "SwissCognitive",
+    "profile_url": "https://x.com/SwissCognitive",
+    "name": "SwissCognitive, AI Venture, Advisory & Research",
+    "description": "We are committed to unleashing the power of AI in the business world. With our AI research, advisory, and ventures, we bring a blend of expertise to the Table.",
+    "description_entities": {
+      "description": {},
+      "url": {
+        "urls": [
+          {
+            "display_url": "swisscognitive.com",
+            "expanded_url": "http://www.swisscognitive.com",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/Jie0BlPqqa"
+          }
+        ]
+      }
+    },
+    "profile_description_language": "en",
+    "grok_translation_available": false,
+    "grok_translated_bio": "",
+    "grok_source_language": "",
+    "grok_destination_language": "",
+    "location": "Switzerland",
+    "created_at": "2016-12-11T20:51:09Z",
+    "followers_count": 143618,
+    "friends_count": 97935,
+    "favourites_count": 25262,
+    "tweets_count": 31705,
+    "media_count": 5910,
+    "verified": false,
+    "verified_type": "",
+    "is_blue_verified": true,
+    "protected": false,
+    "possibly_sensitive": false,
+    "profile_interstitial_type": "",
+    "can_media_tag": true,
+    "account_label": null,
+    "professional_type": "Business",
+    "professional_categories": [
+      "Professional Services"
+    ],
+    "affiliation_name": "",
+    "affiliation_url": "",
+    "affiliation_badge_url": "",
+    "pinned_tweet_ids": [],
+    "profile_image_shape": "Circle",
+    "subscription_eligible": false,
+    "bio_urls": [],
+    "bio_mentions": [],
+    "bio_hashtags": [],
+    "website_url": "http://www.swisscognitive.com",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1514645499017637892/86X1rBve_normal.jpg",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/808051518242979841/1636965433"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "1646113024527171587",
+    "screen_name": "AAAPadSF",
+    "profile_url": "https://x.com/AAAPadSF",
+    "name": "Autonomous Ai Agents PAD by PaloAlto Research Lab",
+    "description": "🏗 in SF📍🌉🇺🇸 with 🧡 + ☕️ by \"Palo Alto Research Labs 🧪\", \"Silicon Valley Syndicate Ventures\", few Stanford alumni 👨‍, and Ex-google engineers... Stealth!",
+    "description_entities": {
+      "description": {},
+      "url": {
+        "urls": [
+          {
+            "display_url": "palo-alto.ai/en/",
+            "expanded_url": "https://palo-alto.ai/en/",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/ESRFhIgIRE"
+          }
+        ]
+      }
+    },
+    "profile_description_language": "en",
+    "grok_translation_available": false,
+    "grok_translated_bio": "",
+    "grok_source_language": "",
+    "grok_destination_language": "",
+    "location": "San Francisco / Palo Alto",
+    "created_at": "2023-04-12T11:28:57Z",
+    "followers_count": 137376,
+    "friends_count": 2917,
+    "favourites_count": 7363,
+    "tweets_count": 7367,
+    "media_count": 1078,
+    "verified": false,
+    "verified_type": "",
+    "is_blue_verified": false,
+    "protected": false,
+    "possibly_sensitive": false,
+    "profile_interstitial_type": "",
+    "can_media_tag": true,
+    "account_label": null,
+    "professional_type": "Business",
+    "professional_categories": [],
+    "affiliation_name": "",
+    "affiliation_url": "",
+    "affiliation_badge_url": "",
+    "pinned_tweet_ids": [
+      "1922925129064935897"
+    ],
+    "profile_image_shape": "Circle",
+    "subscription_eligible": false,
+    "bio_urls": [],
+    "bio_mentions": [],
+    "bio_hashtags": [],
+    "website_url": "https://palo-alto.ai/en/",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1876702800811364352/9W1yA5kW_normal.jpg",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646113024527171587/1774040265"
+  }
+]

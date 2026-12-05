@@ -7,6 +7,7 @@ Prepared 2026-12-05. This project uses Apify's official MCP service and original
 - [Official agent plugins](https://docs.apify.com/agents/plugins): client-specific integration choices.
 - [Claude Code MCP](https://code.claude.com/docs/en/mcp): client setup.
 - [Codex MCP](https://developers.openai.com/codex/mcp/): client setup.
+- [Codex noninteractive mode](https://developers.openai.com/codex/noninteractive/): the `codex exec` path used by the real agent example.
 - [Skills CLI](https://github.com/vercel-labs/skills): installation from public repositories.
 
-The catalog's public listing state was read from Apify's public Actor API. Input-name hints came from the preparation snapshot; agents fetch current schemas before a new call. Actual example run records identify the remote MCP path used. Client setup documentation and real Actor runs are separate evidence.
+The catalog's public listing state was read from Apify's public Actor API. Input-name hints came from the preparation snapshot; agents fetch current schemas before a new call. Actual example run records distinguish the three direct JSON-RPC calls from the real Codex CLI workflow. Three existing public Tasks were checked through Apify's Task API and their public pages. Client setup documentation, public Task checks, and observed Agent/Actor runs are identified separately.

@@ -1,0 +1,80 @@
+{
+  "client": "Codex CLI",
+  "client_version": "0.171.0-alpha.13.2",
+  "execution": "Real noninteractive codex exec session using the installed x-twitter-research Skill and official Apify remote MCP",
+  "authorization": "Bearer token supplied through a process environment variable",
+  "agent_started_at": "2026-12-05T11:20:36.564Z",
+  "agent_finished_at": "2026-12-05T11:21:39.017Z",
+  "agent_elapsed_seconds": 62.453,
+  "skill_files_read": [
+    "skills/x-twitter-research/SKILL.md",
+    "skills/x-twitter-research/references/accounts-and-audiences.md"
+  ],
+  "actor_runs_started": 1,
+  "mcp_calls": [
+    {
+      "server": "x-twitter-data",
+      "tool": "fetch-actor-details",
+      "arguments": {
+        "actor": "arjun_code/x-twitter-people-search-scraper",
+        "output": {
+          "inputSchema": true,
+          "outputSchema": true,
+          "pricing": true
+        }
+      },
+      "status": "completed",
+      "observed_result": {
+        "schema_and_pricing_received": true
+      }
+    },
+    {
+      "server": "x-twitter-data",
+      "tool": "call-actor",
+      "arguments": {
+        "actor": "arjun_code/x-twitter-people-search-scraper",
+        "input": {
+          "searchQueries": [
+            "AI researcher"
+          ],
+          "maxUsersPerQuery": 3,
+          "visibility": "public"
+        },
+        "callOptions": {
+          "timeout": 180,
+          "maxTotalChargeUsd": 0.05
+        },
+        "waitSecs": 30
+      },
+      "status": "completed",
+      "observed_result": {
+        "runId": "dpqMH3wd2yJTPTOtI",
+        "actorId": "FcAofOHb1aYDTujVf",
+        "actorName": "arjun_code/x-twitter-people-search-scraper",
+        "status": "SUCCEEDED",
+        "startedAt": "2026-12-05T11:21:07.169Z",
+        "finishedAt": "2026-12-05T11:21:15.228Z",
+        "actor_runtime_seconds": 7.914,
+        "dataset_id": "lMPVyxe24ML5a0L6I",
+        "dataset_item_count": 3
+      }
+    },
+    {
+      "server": "x-twitter-data",
+      "tool": "get-dataset-items",
+      "arguments": {
+        "datasetId": "lMPVyxe24ML5a0L6I",
+        "limit": 3,
+        "clean": true
+      },
+      "status": "completed",
+      "observed_result": {
+        "datasetId": "lMPVyxe24ML5a0L6I",
+        "itemCount": 3,
+        "totalItemCount": 3
+      }
+    }
+  ],
+  "exports_match_dataset": true,
+  "note": "Selected objective tool events and outcomes. Private authentication, system instructions and model reasoning are not included."
+}

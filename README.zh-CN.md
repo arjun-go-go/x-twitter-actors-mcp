@@ -8,11 +8,31 @@
 
 ## 从一个小样例开始
 
-| 目标 | 示例 | Apify 工具 |
+| 目标 | 示例 | 直接打开公开 Task |
 | --- | --- | --- |
-| 导出账号粉丝 | [OpenAI 的10条粉丝资料](examples/export-followers/README.md) | [Followers / Following](https://apify.com/arjun_code/x-twitter-followers-followings-scraper) |
-| 按领域找账号 | [AI researcher 的5条搜索结果](examples/find-creators/README.md) | [People Search](https://apify.com/arjun_code/x-twitter-people-search-scraper) |
-| 查看推文传播参与者 | [小批量转推与引用作者](examples/collect-post-engagement/README.md) | [Retweeters / Quotes](https://apify.com/arjun_code/x-twitter-retweeters-scraper) |
+| 导出账号粉丝 | [OpenAI 的10条粉丝资料](examples/export-followers/README.md) | [导出 X 粉丝到 CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
+| 按领域找账号 | [AI researcher 的5条搜索结果](examples/find-creators/README.md) | [寻找创作者和影响者](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
+| 查看推文传播参与者 | [小批量转推与引用作者](examples/collect-post-engagement/README.md) | [导出转推与引用作者](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
+
+Task 是已经保存好参数的任务模板，打开后可在 Apify 中修改并执行。执行前查看预设输入和 Actor 价格；模板参数可能与仓库里的示例不同。也可以按下面的步骤通过 Agent 调用。
+
+## 真实结果预览
+
+以下是 **2026 年 12 月 5 日**使用 `AI researcher` 搜索得到的真实账号：
+
+| 用户名 | 名称 | 粉丝数 | 主页 |
+| --- | --- | ---: | --- |
+| `berkeley_ai` | Berkeley AI Research | 304,921 | [查看 X 主页](https://x.com/berkeley_ai) |
+| `SwissCognitive` | SwissCognitive, AI Venture, Advisory & Research | 143,615 | [查看 X 主页](https://x.com/SwissCognitive) |
+| `AAAPadSF` | Autonomous Ai Agents PAD by PaloAlto Research Lab | 137,381 | [查看 X 主页](https://x.com/AAAPadSF) |
+
+[查看全部 5 条 JSON](examples/find-creators/result.sample.json) · [查看 CSV](examples/find-creators/result.sample.csv) · [查看输入和运行记录](examples/find-creators/README.md)
+
+这是采集当时的结果，包含用户名、简介、粉丝数、认证信息和主页链接等字段；实时数据可能变化。
+
+### 真实 Agent：从需求到 CSV
+
+[查看 Codex 实际执行示例](examples/agent-people-search/README.md)：只给出搜索目标，由 Codex 读取 Skill、选择 People Search、查看 Schema 与价格、执行一次查询、读取 Dataset，最后导出 3 条真实资料的 [CSV](examples/agent-people-search/creators.csv) 和 [JSON](examples/agent-people-search/creators.json)。示例附有实际提示词、工具调用、Run ID 和耗时。
 
 ## 使用方法
 

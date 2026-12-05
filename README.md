@@ -10,13 +10,31 @@ Export followers, find creators, collect retweeters and quotes, explore Communit
 
 ## Choose a task
 
-| I want to… | Worked example | Run on Apify |
+| I want to… | Worked example | Open a public Task |
 | --- | --- | --- |
-| Export a public account's followers | [10 followers of OpenAI](examples/export-followers/README.md) | [Followers & Following](https://apify.com/arjun_code/x-twitter-followers-followings-scraper) |
-| Find accounts in a particular field | [5 results for AI researcher](examples/find-creators/README.md) | [People Search](https://apify.com/arjun_code/x-twitter-people-search-scraper) |
-| Find who retweeted or quoted a post | [Small retweeter and quote-author export](examples/collect-post-engagement/README.md) | [Retweeters & Quotes](https://apify.com/arjun_code/x-twitter-retweeters-scraper) |
+| Export a public account's followers | [10 followers of OpenAI](examples/export-followers/README.md) | [Export X Followers to CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers) |
+| Find accounts in a particular field | [5 results for AI researcher](examples/find-creators/README.md) | [Find Influencers and Creators](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x) |
+| Find who retweeted or quoted a post | [Small retweeter and quote-author export](examples/collect-post-engagement/README.md) | [Export Retweeters and Quote Authors](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together) |
+
+Public Tasks open editable presets in Apify. Review their inputs and the Actor's pricing before starting; their presets can differ from the worked examples. You can also use an agent through MCP below.
+
+## What the output looks like
+
+Actual People Search results for `AI researcher`, collected on **December 5, 2026**:
+
+| Account | Name | Followers | Profile |
+| --- | --- | ---: | --- |
+| `berkeley_ai` | Berkeley AI Research | 304,921 | [Open on X](https://x.com/berkeley_ai) |
+| `SwissCognitive` | SwissCognitive, AI Venture, Advisory & Research | 143,615 | [Open on X](https://x.com/SwissCognitive) |
+| `AAAPadSF` | Autonomous Ai Agents PAD by PaloAlto Research Lab | 137,381 | [Open on X](https://x.com/AAAPadSF) |
+
+[View all 5 rows as JSON](examples/find-creators/result.sample.json) · [Open the CSV](examples/find-creators/result.sample.csv) · [See the input and run record](examples/find-creators/README.md)
 
 The sample files record a particular collection time. Live results can change. They show selected fields from real outputs, not a promise that displayed X totals can all be exported.
+
+### From a request to a CSV, with a real agent
+
+In the [recorded Codex example](examples/agent-people-search/README.md), the request named a goal, not an Actor. Codex read the Skill, selected People Search, inspected its schema and pricing, ran one small query, read the dataset, and exported 3 profiles as [CSV](examples/agent-people-search/creators.csv) and [JSON](examples/agent-people-search/creators.json). The example includes the actual prompt, tool calls, run ID, and timings.
 
 ## Quick start
 
@@ -67,7 +85,7 @@ You can also use the [exact JSON input and MCP calls](examples/export-followers/
 | Lists | Keyword search, List details, members/subscribers |
 | Monitoring | Post performance, profile and username changes |
 
-[Choose an Actor by task](catalog/README.md). The catalog covers the published collection; the three worked examples document the real MCP paths exercised for this release.
+[Choose an Actor by task](catalog/README.md). The catalog covers the published collection. Three direct MCP examples and one real Codex agent workflow document the paths exercised for this release.
 
 ## Pricing and results
 

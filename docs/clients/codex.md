@@ -41,4 +41,6 @@ The [exact JSON input](../../examples/find-creators/input.json) and [recorded ex
 
 ## Evidence
 
-The real examples were executed through remote MCP with a JSON-RPC client. These setup steps are based on the official Codex and Apify documentation; this release does not claim an interactive Codex App/CLI conversation was exercised.
+The [real Codex example](../../examples/agent-people-search/README.md) was completed on December 5, 2026 using Codex CLI `0.171.0-alpha.13.2` and `codex exec`. The agent read the installed Skill, selected People Search, inspected its schema and pricing, started one Actor run, read its dataset, and wrote CSV/JSON files. All 3 exported rows match the observed dataset response.
+
+That run used a Bearer token supplied through an environment variable and a per-run MCP configuration. It verifies the noninteractive CLI path. Codex App UI and the OAuth sign-in flow above were not exercised by this run; those setup instructions follow the official documentation. The earlier three examples used a direct JSON-RPC client and are recorded separately.

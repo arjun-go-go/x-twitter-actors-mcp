@@ -2,6 +2,10 @@
 
 [Open the Actor on Apify](https://apify.com/arjun_code/x-twitter-followers-followings-scraper) · [Current pricing](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/pricing) · [Copy-ready prompt](prompt.md)
 
+## Start from a public Task
+
+[Open Export X Followers to CSV](https://apify.com/arjun_code/x-twitter-followers-followings-scraper/examples/get-x-followers). Its verified preset requests up to 10 followers of `OpenAI`, matching the input below. Review or change the input in Apify before running it under your account.
+
 ## Input
 
 Paste [input.json](input.json) into the Actor's Apify input editor, or ask your connected agent to use it:
@@ -36,7 +40,7 @@ Actual run: `SUCCEEDED`, 10 rows, 5.771s Actor-reported runtime. Collected 2026-
 
 Preview only. The JSON and CSV files include the selected fields for every saved row.
 
-[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All three example records](../../docs/example-runs.md)
+[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All recorded runs](../../docs/example-runs.md)
 
 The sample preserves actual returned values and may include empty strings or missing fields. It is a dated snapshot, not a current result or a completeness guarantee. The Actor can return additional fields; request its current output schema when needed.
 

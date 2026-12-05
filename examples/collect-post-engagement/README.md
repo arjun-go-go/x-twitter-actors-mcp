@@ -2,6 +2,10 @@
 
 [Open the Actor on Apify](https://apify.com/arjun_code/x-twitter-retweeters-scraper) · [Current pricing](https://apify.com/arjun_code/x-twitter-retweeters-scraper/pricing) · [Copy-ready prompt](prompt.md)
 
+## Start from a public Task
+
+[Open Export X Retweeters and Quote Authors Together](https://apify.com/arjun_code/x-twitter-retweeters-scraper/examples/export-x-retweeters-and-quote-authors-together). Its verified preset requests up to 5 retweeters and 5 quote authors for [this Elon Musk post](https://x.com/elonmusk/status/2108952286030356925). Change the post URL to the SpaceX post below if you want to use this example's input. Review the Actor's pricing before starting.
+
 ## Input
 
 Paste [input.json](input.json) into the Actor's Apify input editor, or ask your connected agent to use it:
@@ -37,7 +41,7 @@ Actual run: `SUCCEEDED`, 10 rows, 8.239s Actor-reported runtime. Collected 2026-
 
 Preview only. The JSON and CSV files include the selected fields for every saved row.
 
-[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All three example records](../../docs/example-runs.md)
+[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All recorded runs](../../docs/example-runs.md)
 
 The sample preserves actual returned values and may include empty strings or missing fields. It is a dated snapshot, not a current result or a completeness guarantee. The Actor can return additional fields; request its current output schema when needed.
 

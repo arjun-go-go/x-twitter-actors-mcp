@@ -2,6 +2,10 @@
 
 [Open the Actor on Apify](https://apify.com/arjun_code/x-twitter-people-search-scraper) · [Current pricing](https://apify.com/arjun_code/x-twitter-people-search-scraper/pricing) · [Copy-ready prompt](prompt.md)
 
+## Start from a public Task
+
+[Open Find Influencers and Creators on X](https://apify.com/arjun_code/x-twitter-people-search-scraper/examples/find-influencers-and-creators-on-x). Its verified preset searches `AI creator` and `fintech influencer`, with up to 10 profiles per query. To reproduce the smaller example below, change the query to `AI researcher` and the limit to 5 before running.
+
 ## Input
 
 Paste [input.json](input.json) into the Actor's Apify input editor, or ask your connected agent to use it:
@@ -35,7 +39,7 @@ Actual run: `SUCCEEDED`, 5 rows, 7.893s Actor-reported runtime. Collected 2026-1
 
 Preview only. The JSON and CSV files include the selected fields for every saved row.
 
-[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All three example records](../../docs/example-runs.md)
+[Selected-field JSON sample](result.sample.json) · [CSV sample](result.sample.csv) · [Recorded run](run-summary.json) · [All recorded runs](../../docs/example-runs.md)
 
 The sample preserves actual returned values and may include empty strings or missing fields. It is a dated snapshot, not a current result or a completeness guarantee. The Actor can return additional fields; request its current output schema when needed.
 
