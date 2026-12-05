@@ -14,7 +14,7 @@ Run in the project where you want to use the examples:
 claude mcp add --transport http --scope project x-twitter-data "https://mcp.apify.com/?tools=fetch-actor-details,call-actor"
 ```
 
-The command creates or updates the project's MCP configuration. The equivalent [JSON configuration](../../configs/claude-code.json) is provided for inspection. Use the MCP screen (`/mcp`) to complete Apify OAuth authentication and view the connection state. Follow any client prompts for project configuration.
+The command creates or updates the project's `.mcp.json`. The equivalent [JSON configuration](../../configs/claude-code.json) is provided for inspection. Keep `"type": "http"` when copying a remote-server entry into Claude Code. Use the MCP screen (`/mcp`) to complete Apify OAuth authentication and view the connection state. Follow any client prompts for project configuration.
 
 If you already use the [official Apify plugin](https://github.com/apify/apify-claude-code-plugin), its existing connection can be used for the same example calls.
 
@@ -40,4 +40,6 @@ Actor usage is paid according to its current page. See [pricing and result handl
 
 ## Evidence and current client behavior
 
-The small example was executed through the remote MCP JSON-RPC interface; this release does not claim an interactive Claude Code session was exercised. The installation command follows [Claude Code's official MCP guide](https://code.claude.com/docs/en/mcp). Consult that guide for client-version-specific UI changes.
+Rechecked **December 5, 2026** against [Claude Code's official MCP guide](https://code.claude.com/docs/en/mcp) and the installed Claude Code `2.1.148` CLI help. The CLI exposes the documented `--transport http` and `--scope project` options; the JSON template parses correctly. No connection was added during this review.
+
+The small Actor examples were executed through the remote MCP JSON-RPC interface. An authenticated Claude Code MCP session and its OAuth flow were not exercised. Consult the official guide for client-version-specific UI changes.

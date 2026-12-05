@@ -17,7 +17,7 @@ Checked **December 5, 2026**. Cursor's MCP documentation now redirects to Grok B
 }
 ```
 
-3. Open **Tools & MCPs**, connect the server, and complete the Apify browser sign-in. Reuse an existing official Apify plugin connection if it already exposes the required tools. [Apify connection options](https://docs.apify.com/mcp#connect-and-authorize)
+3. Open the MCP controls for your surface: **Tools & MCPs** in the editor settings, or **Customize** in the current Agents Window. Connect the server and complete the Apify browser sign-in. Reuse an existing official Apify plugin connection if it already exposes the required tools. [Apify connection options](https://docs.apify.com/mcp#connect-and-authorize) · [Official plugin/editor instructions](https://docs.apify.com/agents/plugins)
 4. In agent chat, use the [small first request](README.md#first-request-after-connecting). Inspect the actual tool calls and returned run/dataset IDs.
 
 For token-based setups, the documented header interpolation is `Bearer ${env:APIFY_TOKEN}` with the variable available to the editor process. OAuth avoids copying a token into the configuration.

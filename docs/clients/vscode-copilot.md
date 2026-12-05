@@ -2,6 +2,8 @@
 
 Checked **December 5, 2026** against Microsoft's December 2 documentation. This guide uses the **Copilot harness** and its native `mcpServers` configuration. You need a Copilot session with MCP enabled by your account and organization. [Official setup guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
 
+Use an up-to-date VS Code release that provides the Copilot harness described by that guide. Versions predating VS Code's MCP support cannot use this setup. If **Copilot Global** is unavailable, check the official guide's harness requirements before applying the file configuration below.
+
 ## Connect using the UI
 
 1. With Copilot selected, run **Chat: Open Customizations**, open **MCP Servers**, and add an HTTP server.
