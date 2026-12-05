@@ -1,0 +1,34 @@
+{
+  "actor": "arjun_code/x-twitter-people-search-scraper",
+  "run_id": "mR1aHmpG5f5WzmPRR",
+  "run_url": "https://console.apify.com/actors/runs/mR1aHmpG5f5WzmPRR",
+  "status": "SUCCEEDED",
+  "started_at": "2026-12-05T07:57:20.982Z",
+  "finished_at": "2026-12-05T07:57:29.066Z",
+  "actor_runtime_seconds": 7.893,
+  "dataset_id": "raaJ5RxQ9U52EVUf2",
+  "dataset_item_count": 5,
+  "sample_item_count": 5,
+  "status_counts": {
+    "success": 5
+  },
+  "sample_fields": [
+    "status",
+    "search_query",
+    "user_id",
+    "screen_name",
+    "name",
+    "description",
+    "followers_count",
+    "verified",
+    "is_blue_verified",
+    "profile_url"
+  ],
+  "execution_path": "Official Apify remote MCP / Streamable HTTP, using a JSON-RPC client",
+  "tools_used": [
+    "fetch-actor-details",
+    "call-actor",
+    "get-dataset-items"
+  ],
+  "client_ui_exercised": false
+}

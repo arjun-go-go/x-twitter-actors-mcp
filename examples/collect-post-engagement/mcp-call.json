@@ -1,0 +1,16 @@
+{
+  "actor": "arjun_code/x-twitter-retweeters-scraper",
+  "input": {
+    "tweets": [
+      "https://x.com/SpaceX/status/2099220930589327483"
+    ],
+    "resultType": "both",
+    "maxRetweetersPerTweet": 5,
+    "maxQuoteUsersPerTweet": 5
+  },
+  "waitSecs": 30,
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.05
+  }
+}

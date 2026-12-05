@@ -1,0 +1,15 @@
+{
+  "actor": "arjun_code/x-twitter-followers-followings-scraper",
+  "input": {
+    "screenNames": [
+      "OpenAI"
+    ],
+    "relationshipType": "followers",
+    "maxItemsPerUser": 10
+  },
+  "waitSecs": 30,
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.05
+  }
+}

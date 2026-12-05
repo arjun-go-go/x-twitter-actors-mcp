@@ -1,0 +1,14 @@
+{
+  "actor": "arjun_code/x-twitter-people-search-scraper",
+  "input": {
+    "searchQueries": [
+      "AI researcher"
+    ],
+    "maxUsersPerQuery": 5
+  },
+  "waitSecs": 30,
+  "callOptions": {
+    "timeout": 180,
+    "maxTotalChargeUsd": 0.05
+  }
+}

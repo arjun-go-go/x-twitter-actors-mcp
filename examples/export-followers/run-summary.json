@@ -1,0 +1,36 @@
+{
+  "actor": "arjun_code/x-twitter-followers-followings-scraper",
+  "run_id": "oQvoQZiBMh6YzQe7p",
+  "run_url": "https://console.apify.com/actors/runs/oQvoQZiBMh6YzQe7p",
+  "status": "SUCCEEDED",
+  "started_at": "2026-12-05T07:54:56.406Z",
+  "finished_at": "2026-12-05T07:55:02.318Z",
+  "actor_runtime_seconds": 5.771,
+  "dataset_id": "7Okg80VWbgX0WfUaL",
+  "dataset_item_count": 10,
+  "sample_item_count": 10,
+  "status_counts": {
+    "success": 10
+  },
+  "sample_fields": [
+    "status",
+    "source_screen_name",
+    "relationship_type",
+    "user_id",
+    "screen_name",
+    "name",
+    "description",
+    "followers_count",
+    "verified",
+    "is_blue_verified",
+    "profile_url"
+  ],
+  "execution_path": "Official Apify remote MCP / Streamable HTTP, using a JSON-RPC client",
+  "tools_used": [
+    "fetch-actor-details",
+    "call-actor",
+    "get-actor-run",
+    "get-dataset-items"
+  ],
+  "client_ui_exercised": false
+}

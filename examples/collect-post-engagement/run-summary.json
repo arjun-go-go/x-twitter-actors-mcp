@@ -1,0 +1,40 @@
+{
+  "actor": "arjun_code/x-twitter-retweeters-scraper",
+  "run_id": "1SzukgXcycnCCaSvF",
+  "run_url": "https://console.apify.com/actors/runs/1SzukgXcycnCCaSvF",
+  "status": "SUCCEEDED",
+  "started_at": "2026-12-05T07:57:21.007Z",
+  "finished_at": "2026-12-05T07:57:29.400Z",
+  "actor_runtime_seconds": 8.239,
+  "dataset_id": "qPvZUE1cdVhA1iUbq",
+  "dataset_item_count": 10,
+  "sample_item_count": 10,
+  "status_counts": {
+    "success": 10
+  },
+  "sample_fields": [
+    "status",
+    "engagement_type",
+    "tweet_id",
+    "tweet_url",
+    "user_id",
+    "screen_name",
+    "name",
+    "followers_count",
+    "profile_url",
+    "quote_tweet_id",
+    "quote_tweet_url",
+    "quote_text"
+  ],
+  "execution_path": "Official Apify remote MCP / Streamable HTTP, using a JSON-RPC client",
+  "tools_used": [
+    "fetch-actor-details",
+    "call-actor",
+    "get-dataset-items"
+  ],
+  "client_ui_exercised": false,
+  "engagement_type_counts": {
+    "retweet": 5,
+    "quote": 5
+  }
+}

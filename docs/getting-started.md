@@ -1,0 +1,50 @@
+# Connect your agent to X data
+
+You need an Apify account and an MCP-compatible client. Node.js/npm is needed only if you use the optional `npx skills` installer; the remote MCP connection itself runs on Apify.
+
+## Choose your first task
+
+Start with [10 follower profiles](../examples/export-followers/README.md), [5 people-search results](../examples/find-creators/README.md), or [a small engagement export](../examples/collect-post-engagement/README.md). The [catalog](../catalog/README.md) explains the other tasks.
+
+## Connect and authorize
+
+Use the [Claude Code guide](clients/claude-code.md) or [Codex guide](clients/codex.md). For another MCP client, use [Apify's configurator](https://mcp.apify.com/).
+
+```text
+https://mcp.apify.com/?tools=fetch-actor-details,call-actor
+```
+
+The connection uses Streamable HTTP. Complete the Apify OAuth sign-in in your client. If you already installed the official Apify plugin, reuse its connection when it exposes `fetch-actor-details`, `call-actor`, and the run/result tools.
+
+## Optional: add the research Skill
+
+```bash
+npx skills add arjun-go-go/x-twitter-actors-mcp --skill x-twitter-research
+```
+
+Select the intended agent in the installer. Its [Skill entry point](../skills/x-twitter-research/SKILL.md) links to self-contained references for the whole collection.
+
+## Understand the complete call
+
+1. `fetch-actor-details`: read the current input schema, output schema, and pricing.
+2. `call-actor`: pass the Actor name and its input. This starts a run under your Apify account.
+3. `get-actor-run`: use the returned run ID if the run is still active.
+4. `get-dataset-items`: use that run's default dataset ID to read the records.
+
+The selected MCP tools were observed to include `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, and `abort-actor-run` automatically. Tool availability may change; the client's current tool list is authoritative.
+
+For a completed `call-actor` response, the dataset ID can be under `storages.datasets.default.id`. An Actor run response can instead use `defaultDatasetId`. The worked examples show the structure returned during this release.
+
+The examples' `maxTotalChargeUsd` is a selected pay-per-event run limit, not a quoted price and not a substitute for an Actor's own result limit. Pricing can include a start event. Set run options under `callOptions`, and collection limits in the Actor's `input`.
+
+## Read the result correctly
+
+A `SUCCEEDED` run can contain business-status rows. Check their `status` and `message` rather than assuming every row is a matching profile or post. Read partial and empty results as the Actor reports them. Reuse the same dataset for further formatting or analysis.
+
+These guides describe batch runs. A Server Actor's HTTP interface can use different parameters, so use the documented batch path for these example JSON inputs.
+
+## Sources
+
+- [Apify MCP connection and tool selection](https://docs.apify.com/mcp)
+- [Official agent plugins](https://docs.apify.com/agents/plugins)
+- [Recorded example runs](example-runs.md)

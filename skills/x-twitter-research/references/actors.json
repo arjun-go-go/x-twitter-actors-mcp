@@ -1,0 +1,408 @@
+{
+  "checked_at": "2026-12-05",
+  "publisher": "arjun_code",
+  "actors": [
+    {
+      "id": "arjun_code/x-twitter-people-search-scraper",
+      "title": "X (Twitter) People Search Scraper – Find X Users",
+      "url": "https://apify.com/arjun_code/x-twitter-people-search-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-people-search-scraper/pricing",
+      "input_names": [
+        "searchQueries",
+        "maxUsersPerQuery",
+        "minFollowers",
+        "maxFollowers",
+        "minTweets",
+        "verification",
+        "visibility",
+        "requireWebsite",
+        "locationKeywords",
+        "createdAfter",
+        "createdBefore"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Find public X accounts by topic, profession, name, or keyword; optionally filter the saved profiles.",
+      "example_url": "https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/find-creators"
+    },
+    {
+      "id": "arjun_code/x-twitter-similar-accounts-finder",
+      "title": "X (Twitter) Similar Accounts Finder — No Login",
+      "url": "https://apify.com/arjun_code/x-twitter-similar-accounts-finder",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-similar-accounts-finder/pricing",
+      "input_names": [
+        "usernames",
+        "maxResultsPerUser"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Find accounts X recommends as similar to an existing account."
+    },
+    {
+      "id": "arjun_code/x-twitter-followers-followings-scraper",
+      "title": "X Followers & Following Scraper — At Scale",
+      "url": "https://apify.com/arjun_code/x-twitter-followers-followings-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-followers-followings-scraper/pricing",
+      "input_names": [
+        "screenNames",
+        "userIds",
+        "relationshipType",
+        "maxItemsPerUser",
+        "verification",
+        "visibility",
+        "minFollowers",
+        "maxFollowers",
+        "minTweets",
+        "maxProfilesScannedPerUser",
+        "includeRawUser"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Export available followers or following profiles for specified accounts.",
+      "example_url": "https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/export-followers"
+    },
+    {
+      "id": "arjun_code/x-twitter-follow-relationship-checker",
+      "title": "X (Twitter) Mutual Follow & Relationship Checker",
+      "url": "https://apify.com/arjun_code/x-twitter-follow-relationship-checker",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-follow-relationship-checker/pricing",
+      "input_names": [
+        "firstAccount",
+        "secondAccount"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Check mutual, one-way, or no-follow relationships between two accounts."
+    },
+    {
+      "id": "arjun_code/x-twitter-account-origin-scraper",
+      "title": "X / Twitter Account Origin Intelligence",
+      "url": "https://apify.com/arjun_code/x-twitter-account-origin-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-account-origin-scraper/pricing",
+      "input_names": [
+        "screenNames",
+        "userIds"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Read X-reported account-region, source, and username-change indicators."
+    },
+    {
+      "id": "arjun_code/x-twitter-email-lookup",
+      "title": "X (Twitter) Email Lookup & Profile Finder",
+      "url": "https://apify.com/arjun_code/x-twitter-email-lookup",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-email-lookup/pricing",
+      "input_names": [
+        "usernames",
+        "emails"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Look up available username-email associations in either direction for record matching."
+    },
+    {
+      "id": "arjun_code/x-twitter-affiliates-subscriptions",
+      "title": "X (Twitter) Affiliates & Creator Subscriptions",
+      "url": "https://apify.com/arjun_code/x-twitter-affiliates-subscriptions",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-affiliates-subscriptions/pricing",
+      "input_names": [
+        "collectionType",
+        "accounts",
+        "maxResultsPerAccount"
+      ],
+      "group": "accounts-and-audiences",
+      "purpose": "Collect available affiliated accounts and creator-subscription information."
+    },
+    {
+      "id": "arjun_code/x-twitter-advanced-search-scraper",
+      "title": "X (Twitter) Advanced Search Scraper & API",
+      "url": "https://apify.com/arjun_code/x-twitter-advanced-search-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-advanced-search-scraper/pricing",
+      "input_names": [
+        "searchQueries",
+        "searchMode",
+        "maxPostsPerQuery",
+        "language",
+        "exactPhrase",
+        "anyWords",
+        "hashtags",
+        "cashtags",
+        "fromUsers",
+        "toUsers",
+        "mentionUsers",
+        "startDate",
+        "endDate",
+        "postType",
+        "mediaType",
+        "minLikes",
+        "minRetweets",
+        "minReplies",
+        "excludeWords",
+        "excludeHashtags",
+        "excludeFromUsers"
+      ],
+      "group": "posts-and-content",
+      "purpose": "Find posts using keyword, account, date, media, and engagement search conditions."
+    },
+    {
+      "id": "arjun_code/x-twitter-user-tweets-scraper",
+      "title": "X (Twitter) User Tweets & Replies Scraper",
+      "url": "https://apify.com/arjun_code/x-twitter-user-tweets-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-user-tweets-scraper/pricing",
+      "input_names": [
+        "collectionMode",
+        "screenNames",
+        "userIds",
+        "maxTweetsPerAccount",
+        "tweetType",
+        "includeRetweets",
+        "mediaType"
+      ],
+      "group": "posts-and-content",
+      "purpose": "Export available posts from specified accounts using the Actor's current content and sorting options."
+    },
+    {
+      "id": "arjun_code/x-twitter-media-downloader",
+      "title": "X (Twitter) Tweet Details & Media Downloader",
+      "url": "https://apify.com/arjun_code/x-twitter-media-downloader",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-media-downloader/pricing",
+      "input_names": [
+        "tweets",
+        "storeMediaFiles",
+        "videoQuality",
+        "imageQuality"
+      ],
+      "group": "posts-and-content",
+      "purpose": "Look up posts by URL or ID, including available article and media data."
+    },
+    {
+      "id": "arjun_code/x-twitter-trends-scraper",
+      "title": "X (Twitter) Trends Scraper by Country & City",
+      "url": "https://apify.com/arjun_code/x-twitter-trends-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-trends-scraper/pricing",
+      "input_names": [
+        "countries",
+        "cities",
+        "maxTrendsPerLocation"
+      ],
+      "group": "posts-and-content",
+      "purpose": "Get available current X trends by supported country or city."
+    },
+    {
+      "id": "arjun_code/x-twitter-scraper",
+      "title": "X (Twitter) Scraper — Tweets, Profiles & Lists",
+      "url": "https://apify.com/arjun_code/x-twitter-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-scraper/pricing",
+      "input_names": [
+        "operation",
+        "searchQueries",
+        "usernames",
+        "userIds",
+        "tweets",
+        "listIds",
+        "maxResultsPerInput",
+        "searchMode",
+        "postType",
+        "mediaType",
+        "language",
+        "startDate",
+        "endDate",
+        "minLikes",
+        "minRetweets",
+        "minReplies",
+        "excludeWords",
+        "fromUsers",
+        "mentionUsers"
+      ],
+      "group": "posts-and-content",
+      "purpose": "Use the combined X data entry point when its current modes match the requested task."
+    },
+    {
+      "id": "arjun_code/x-twitter-replies-scraper",
+      "title": "X (Twitter) Replies Scraper — Comments & Threads",
+      "url": "https://apify.com/arjun_code/x-twitter-replies-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-replies-scraper/pricing",
+      "input_names": [
+        "tweets",
+        "maxRepliesPerTweet",
+        "includeSourcePost",
+        "includeRawReply"
+      ],
+      "group": "engagement",
+      "purpose": "Collect visible replies and thread context for a post."
+    },
+    {
+      "id": "arjun_code/x-twitter-retweeters-scraper",
+      "title": "X (Twitter) Retweeters & Quote Tweets Scraper",
+      "url": "https://apify.com/arjun_code/x-twitter-retweeters-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-retweeters-scraper/pricing",
+      "input_names": [
+        "tweets",
+        "resultType",
+        "maxRetweetersPerTweet",
+        "maxQuoteUsersPerTweet",
+        "includeRawUser"
+      ],
+      "group": "engagement",
+      "purpose": "Export available retweeter profiles, quote-post authors, and visible quote content.",
+      "example_url": "https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/examples/collect-post-engagement"
+    },
+    {
+      "id": "arjun_code/x-twitter-tweet-engagers",
+      "title": "X (Twitter) Tweet Engagers & Audience Overlap",
+      "url": "https://apify.com/arjun_code/x-twitter-tweet-engagers",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-tweet-engagers/pricing",
+      "input_names": [
+        "tweets",
+        "collectRetweets",
+        "collectQuoteTweets",
+        "collectReplies",
+        "maxUsersPerTypePerTweet",
+        "minimumTweetsEngaged",
+        "minimumFollowers",
+        "verification",
+        "engagerMatch",
+        "includeThreadReplies"
+      ],
+      "group": "engagement",
+      "purpose": "Collect post-engagement accounts and available audience-overlap information."
+    },
+    {
+      "id": "arjun_code/x-twitter-retweet-checker",
+      "title": "X (Twitter) Retweet Checker — Bulk Account Check",
+      "url": "https://apify.com/arjun_code/x-twitter-retweet-checker",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-retweet-checker/pricing",
+      "input_names": [
+        "tweet",
+        "accounts"
+      ],
+      "group": "engagement",
+      "purpose": "Check whether specified accounts retweeted a specified post."
+    },
+    {
+      "id": "arjun_code/x-twitter-reply-checker",
+      "title": "X (Twitter) Reply Checker — Comment Verifier",
+      "url": "https://apify.com/arjun_code/x-twitter-reply-checker",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-reply-checker/pricing",
+      "input_names": [
+        "tweet",
+        "accounts"
+      ],
+      "group": "engagement",
+      "purpose": "Check whether specified accounts replied to a specified post."
+    },
+    {
+      "id": "arjun_code/x-twitter-communities-search",
+      "title": "X (Twitter) Community Search & Details",
+      "url": "https://apify.com/arjun_code/x-twitter-communities-search",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-communities-search/pricing",
+      "input_names": [
+        "searchQueries",
+        "communityUrlsOrIds",
+        "maxCommunitiesPerQuery",
+        "minMembers",
+        "maxMembers",
+        "joiningOptions"
+      ],
+      "group": "communities",
+      "purpose": "Search Communities by keyword or look up a Community by link or ID."
+    },
+    {
+      "id": "arjun_code/x-twitter-community-members",
+      "title": "X (Twitter) Community Members & Moderators",
+      "url": "https://apify.com/arjun_code/x-twitter-community-members",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-community-members/pricing",
+      "input_names": [
+        "community",
+        "peopleToCollect",
+        "maxProfiles"
+      ],
+      "group": "communities",
+      "purpose": "Export available Community member, administrator, and moderator profiles."
+    },
+    {
+      "id": "arjun_code/x-twitter-community-membership-checker",
+      "title": "X (Twitter) Community Membership Checker",
+      "url": "https://apify.com/arjun_code/x-twitter-community-membership-checker",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-community-membership-checker/pricing",
+      "input_names": [
+        "action",
+        "user",
+        "community",
+        "maxCommunities"
+      ],
+      "group": "communities",
+      "purpose": "Check Community membership and available joined-Community information."
+    },
+    {
+      "id": "arjun_code/x-twitter-list-search-scraper",
+      "title": "X (Twitter) List Search — Find Lists by Keyword",
+      "url": "https://apify.com/arjun_code/x-twitter-list-search-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-list-search-scraper/pricing",
+      "input_names": [
+        "searchQueries",
+        "maxListsPerQuery",
+        "ownerVerification",
+        "minMembers",
+        "maxMembers",
+        "minSubscribers",
+        "onlyWithDescription",
+        "minOwnerFollowers"
+      ],
+      "group": "lists",
+      "purpose": "Find public X Lists by keyword and use the Actor's available List filters."
+    },
+    {
+      "id": "arjun_code/x-twitter-lists-scraper",
+      "title": "X (Twitter) List Members & Subscribers Scraper",
+      "url": "https://apify.com/arjun_code/x-twitter-lists-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-lists-scraper/pricing",
+      "input_names": [
+        "operation",
+        "listIds",
+        "maxUsersPerList",
+        "screenNames",
+        "userIds",
+        "accountListType",
+        "maxListsPerAccount"
+      ],
+      "group": "lists",
+      "purpose": "Look up account Lists and export available List members or subscribers."
+    },
+    {
+      "id": "arjun_code/x-twitter-post-performance-monitor",
+      "title": "X (Twitter) Post Performance & Growth Monitor",
+      "url": "https://apify.com/arjun_code/x-twitter-post-performance-monitor",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-post-performance-monitor/pricing",
+      "input_names": [
+        "tweets",
+        "notificationWebhookUrl",
+        "minimumLikesChange",
+        "minimumRetweetsChange",
+        "minimumQuotesChange",
+        "minimumRepliesChange",
+        "minimumBookmarksChange",
+        "minimumViewsChange",
+        "viewMilestones",
+        "likeMilestones",
+        "retweetMilestones",
+        "quoteMilestones",
+        "replyMilestones",
+        "monitorId"
+      ],
+      "group": "monitoring",
+      "purpose": "Save post-metric snapshots, compare growth over real elapsed time, and optionally send configured alerts."
+    },
+    {
+      "id": "arjun_code/x-twitter-profile-username-history-monitor",
+      "title": "X (Twitter) Profile Change Monitor & Alerts",
+      "url": "https://apify.com/arjun_code/x-twitter-profile-username-history-monitor",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-profile-username-history-monitor/pricing",
+      "input_names": [
+        "screenNames",
+        "userIds",
+        "notificationWebhookUrl",
+        "notifyOn",
+        "maxHistoryVersions",
+        "includeHistory",
+        "monitorId"
+      ],
+      "group": "monitoring",
+      "purpose": "Monitor profile or username changes and maintain the Actor's recorded history."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "891077171673931776",
+    "screen_name": "berkeley_ai",
+    "name": "Berkeley AI Research",
+    "description": "We're graduate students, postdocs, faculty and scientists at the cutting edge of artificial intelligence research.",
+    "followers_count": 304921,
+    "verified": false,
+    "is_blue_verified": true,
+    "profile_url": "https://x.com/berkeley_ai"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "808051518242979841",
+    "screen_name": "SwissCognitive",
+    "name": "SwissCognitive, AI Venture, Advisory & Research",
+    "description": "We are committed to unleashing the power of AI in the business world. With our AI research, advisory, and ventures, we bring a blend of expertise to the Table.",
+    "followers_count": 143615,
+    "verified": false,
+    "is_blue_verified": true,
+    "profile_url": "https://x.com/SwissCognitive"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "1646113024527171587",
+    "screen_name": "AAAPadSF",
+    "name": "Autonomous Ai Agents PAD by PaloAlto Research Lab",
+    "description": "🏗 in SF📍🌉🇺🇸 with 🧡 + ☕️ by \"Palo Alto Research Labs 🧪\", \"Silicon Valley Syndicate Ventures\", few Stanford alumni 👨‍, and Ex-google engineers... Stealth!",
+    "followers_count": 137381,
+    "verified": false,
+    "is_blue_verified": false,
+    "profile_url": "https://x.com/AAAPadSF"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "1335773237683240960",
+    "screen_name": "DbrxMosaicAI",
+    "name": "Databricks AI Research",
+    "description": "We remove the barriers to state-of-the-art generative AI model development and make data + AI available to all.",
+    "followers_count": 54490,
+    "verified": false,
+    "is_blue_verified": true,
+    "profile_url": "https://x.com/DbrxMosaicAI"
+  },
+  {
+    "status": "success",
+    "search_query": "AI researcher",
+    "user_id": "1465728402372059144",
+    "screen_name": "DAIRInstitute",
+    "name": "Distributed AI Research Institute is on Mastodon",
+    "description": "AI is not inevitable. We DAIR to imagine, build & use AI deliberately. \nMastodon https://t.co/UgbcztMQ0K\nBluesky https://t.co/s2ojFTUVX3",
+    "followers_count": 22499,
+    "verified": false,
+    "is_blue_verified": false,
+    "profile_url": "https://x.com/DAIRInstitute"
+  }
+]

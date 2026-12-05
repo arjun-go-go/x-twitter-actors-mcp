@@ -1,0 +1,8 @@
+{
+  "tweets": [
+    "https://x.com/SpaceX/status/2099220930589327483"
+  ],
+  "resultType": "both",
+  "maxRetweetersPerTweet": 5,
+  "maxQuoteUsersPerTweet": 5
+}
