@@ -1,0 +1,90 @@
+# X (Twitter) Data for AI Agents
+
+**Use Claude Code, Codex, or another MCP-compatible agent to collect X data with Arjun's Apify Actors.**
+
+Export followers, find creators, collect retweeters and quotes, explore Communities and Lists, or monitor changes. This project provides an installable Skill, client setup guides, and small examples with real output.
+
+**[Start with an example](#choose-a-task) · [Connect your agent](docs/getting-started.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)**
+
+> Disclosure: these Actors are published by Arjun (`arjun_code`). The guide and Skill are open source; Actor runs use your own Apify account and each Actor's current pricing. Start with a small sample and check the pricing page. You do not need to provide X login cookies or an official X API key for these examples.
+
+## Choose a task
+
+| I want to… | Worked example | Run on Apify |
+| --- | --- | --- |
+| Export a public account's followers | [10 followers of OpenAI](examples/export-followers/README.md) | [Followers & Following](https://apify.com/arjun_code/x-twitter-followers-followings-scraper) |
+| Find accounts in a particular field | [5 results for AI researcher](examples/find-creators/README.md) | [People Search](https://apify.com/arjun_code/x-twitter-people-search-scraper) |
+| Find who retweeted or quoted a post | [Small retweeter and quote-author export](examples/collect-post-engagement/README.md) | [Retweeters & Quotes](https://apify.com/arjun_code/x-twitter-retweeters-scraper) |
+
+The sample files record a particular collection time. Live results can change. They show selected fields from real outputs, not a promise that displayed X totals can all be exported.
+
+## Quick start
+
+### 1. Connect Apify
+
+Add this remote MCP server in your client and complete the Apify sign-in:
+
+```text
+https://mcp.apify.com/?tools=fetch-actor-details,call-actor
+```
+
+This tool selection exposes Actor details and batch runs, plus Apify's automatically added run/result helpers. If you already use the official Apify plugin with those tools, reuse that connection.
+
+Follow the instructions for [Claude Code](docs/clients/claude-code.md) or [Codex](docs/clients/codex.md). For other clients, use [Apify's current client configurator](https://mcp.apify.com/) and the same prompts.
+
+### 2. Install the optional research Skill
+
+```bash
+npx skills add arjun-go-go/x-twitter-actors-mcp --skill x-twitter-research
+```
+
+The Skill contains the full Actor catalog and loads the relevant task reference when needed. MCP provides the connection; the Skill helps your agent choose and use the appropriate Actor.
+
+### 3. Ask for a small result
+
+```text
+Use the x-twitter-research skill and
+arjun_code/x-twitter-followers-followings-scraper.
+Collect up to 10 available followers of OpenAI.
+Show username, bio, follower count, Blue verification, and profile URL.
+Read the completed run's dataset and include its run ID.
+```
+
+You can also use the [exact JSON input and MCP calls](examples/export-followers/README.md) without installing a Skill.
+
+## What else is covered?
+
+| Area | Examples of supported tasks |
+| --- | --- |
+| Accounts & audiences | People search, similar accounts, followers/following, relationship checks, account-origin signals, email associations, affiliates/subscriptions |
+| Posts & content | Advanced search, account posts, post details/media, current trends, combined data entry point |
+| Engagement | Replies, retweeters, quote authors, audience overlap, specified-account reply/retweet checks |
+| Communities | Search/details, available members/moderators, membership checks |
+| Lists | Keyword search, List details, members/subscribers |
+| Monitoring | Post performance, profile and username changes |
+
+[Choose an Actor by task](catalog/README.md). The catalog covers the published collection; the three worked examples document the real MCP paths exercised for this release.
+
+## Pricing and results
+
+- Review current pricing on the chosen Actor page. A starting charge and result events can apply; a result-count limit is not a fixed-price quote.
+- Keep Actor input separate from MCP run options: `maxTotalChargeUsd` and `timeout` belong in `callOptions`, not in the Actor's `input`.
+- `call-actor` returns a run status and storage IDs. Follow with `get-actor-run` when needed, then `get-dataset-items` for the same run's data.
+- Report the Actor's status and message for empty, partial, or failed results. Missing values and unavailable data are not automatically zeros.
+- Reuse an existing dataset for sorting, formatting, and summaries. Request a new run when fresh data or different collection inputs are needed.
+
+See [getting started](docs/getting-started.md) and [recorded example runs](docs/example-runs.md).
+
+## More resources
+
+- [All Arjun Actors on Apify](https://apify.com/arjun_code)
+- [Practical guides and examples](https://madebyarjun.com/en/)
+- [Importable automation workflows](https://github.com/arjun-go-go/apify-workflow-examples)
+- [Official Apify MCP documentation](https://docs.apify.com/mcp)
+- [Official Apify agent plugins](https://docs.apify.com/agents/plugins)
+
+For a reproducible issue, share the example name, client, and run ID in [GitHub Issues](https://github.com/arjun-go-go/x-twitter-actors-mcp/issues). Keep account credentials in your client's own connection settings.
+
+## License
+
+[MIT](LICENSE) for this project's guide, Skill, and examples. Actor services and third-party platforms have their own pricing and terms. Independent tools; not affiliated with X Corp.
