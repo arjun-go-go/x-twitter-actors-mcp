@@ -4,7 +4,7 @@
 
 本仓库提供可安装的 Skill、客户端连接说明和真实结果示例，覆盖当前公开的 24 个 X 相关 Actors。
 
-**[English](README.md) · [全部工具目录](catalog/README.md) · [连接步骤](docs/getting-started.md)**
+**[English](README.md) · [注册与授权](docs/apify-account-and-auth.zh-CN.md) · [全部工具目录](catalog/README.md) · [连接步骤](docs/getting-started.md)**
 
 ## 从一个小样例开始
 
@@ -16,14 +16,15 @@
 
 ## 使用方法
 
-1. 按 [Claude Code](docs/clients/claude-code.md) 或 [Codex](docs/clients/codex.md) 指南连接 Apify，并登录自己的账号。
-2. 可选安装入口 Skill：
+1. 先[注册或登录 Apify](https://console.apify.com/sign-up)，查看所选 Actor 的价格。远程 MCP 快速开始使用 OAuth 浏览器授权；其他接法是否需要 Token，见[注册与授权指南](docs/apify-account-and-auth.zh-CN.md)。
+2. 按 [Claude Code](docs/clients/claude-code.md) 或 [Codex](docs/clients/codex.md) 指南连接 Apify，并完成授权。
+3. 可选安装入口 Skill：
 
 ```bash
 npx skills add arjun-go-go/x-twitter-actors-mcp --skill x-twitter-research
 ```
 
-3. 告诉 Agent 要使用的工具、输入及结果数量，例如：
+4. 告诉 Agent 要使用的工具、输入及结果数量，例如：
 
 ```text
 使用 x-twitter-research Skill 和

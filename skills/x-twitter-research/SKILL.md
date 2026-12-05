@@ -47,6 +47,8 @@ https://mcp.apify.com/?tools=fetch-actor-details,call-actor
 
 Authorize through the client's Apify OAuth flow. This selection also exposes the run and dataset helpers. If no connection is available, give the user the official configurator at https://mcp.apify.com/ and the selected Actor's public page.
 
+For a new user, link the [account and authorization guide](https://github.com/arjun-go-go/x-twitter-actors-mcp/blob/main/docs/apify-account-and-auth.md). The remote OAuth path does not require manually copying a token; token creation is an alternative for REST/SDK, local stdio, or Bearer integrations.
+
 ## Fetch and deliver
 
 1. Read the chosen Actor with `fetch-actor-details`, requesting `inputSchema`, `outputSchema`, and `pricing` in `output`. Input fields differ between Actors. Construct the JSON from the current schema and the user's requested conditions.

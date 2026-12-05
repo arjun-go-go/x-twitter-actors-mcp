@@ -4,7 +4,7 @@
 
 Export followers, find creators, collect retweeters and quotes, explore Communities and Lists, or monitor changes. This project provides an installable Skill, client setup guides, and small examples with real output.
 
-**[Start with an example](#choose-a-task) · [Connect your agent](docs/getting-started.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)**
+**[Create an Apify account](docs/apify-account-and-auth.md) · [Start with an example](#choose-a-task) · [Connect your agent](docs/getting-started.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)**
 
 > Disclosure: these Actors are published by Arjun (`arjun_code`). The guide and Skill are open source; Actor runs use your own Apify account and each Actor's current pricing. Start with a small sample and check the pricing page. You do not need to provide X login cookies or an official X API key for these examples.
 
@@ -20,7 +20,11 @@ The sample files record a particular collection time. Live results can change. T
 
 ## Quick start
 
-### 1. Connect Apify
+### 1. Create an account and choose authorization
+
+[Register or sign in to Apify](https://console.apify.com/sign-up), then review the chosen Actor's pricing. The remote MCP quick start uses browser OAuth sign-in. API, SDK, local stdio, and Bearer setups can use a token instead; see the [account and authorization guide](docs/apify-account-and-auth.md).
+
+### 2. Connect Apify
 
 Add this remote MCP server in your client and complete the Apify sign-in:
 
@@ -32,7 +36,7 @@ This tool selection exposes Actor details and batch runs, plus Apify's automatic
 
 Follow the instructions for [Claude Code](docs/clients/claude-code.md) or [Codex](docs/clients/codex.md). For other clients, use [Apify's current client configurator](https://mcp.apify.com/) and the same prompts.
 
-### 2. Install the optional research Skill
+### 3. Install the optional research Skill
 
 ```bash
 npx skills add arjun-go-go/x-twitter-actors-mcp --skill x-twitter-research
@@ -40,7 +44,7 @@ npx skills add arjun-go-go/x-twitter-actors-mcp --skill x-twitter-research
 
 The Skill contains the full Actor catalog and loads the relevant task reference when needed. MCP provides the connection; the Skill helps your agent choose and use the appropriate Actor.
 
-### 3. Ask for a small result
+### 4. Ask for a small result
 
 ```text
 Use the x-twitter-research skill and

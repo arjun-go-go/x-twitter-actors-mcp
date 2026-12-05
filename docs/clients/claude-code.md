@@ -2,6 +2,10 @@
 
 This guide adds the official Apify remote MCP service under the name `x-twitter-data`. The Actors execute on Apify.
 
+## Before connecting
+
+Create or sign in to your Apify account using the [account and authorization guide](../apify-account-and-auth.md). This guide uses remote OAuth: complete the browser authorization when prompted, without manually creating or copying a token. Review the selected Actor's current pricing before the first run.
+
 ## Add the connection
 
 Run in the project where you want to use the examples:

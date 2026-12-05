@@ -2,6 +2,10 @@
 
 Use the official Apify MCP service with Codex App or CLI. Reuse the [official Apify plugin](https://github.com/apify/apify-codex-plugin) if it already provides the example's tools.
 
+## Before connecting
+
+Create or sign in to your Apify account using the [account and authorization guide](../apify-account-and-auth.md). The connection below uses OAuth and browser authorization. Manual Token creation is an alternative for integrations that require it. Review the chosen Actor's current pricing before running.
+
 ## Codex CLI connection
 
 ```bash

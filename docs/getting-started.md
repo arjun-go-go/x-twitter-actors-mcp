@@ -2,6 +2,10 @@
 
 You need an Apify account and an MCP-compatible client. Node.js/npm is needed only if you use the optional `npx skills` installer; the remote MCP connection itself runs on Apify.
 
+## Create an account and choose authorization
+
+New to Apify? Follow the [account and authorization guide](apify-account-and-auth.md) ([中文](apify-account-and-auth.zh-CN.md)) to register, sign in, and choose OAuth, Token, or CLI authentication. The remote MCP path below uses browser OAuth; it does not require manually copying a Token.
+
 ## Choose your first task
 
 Start with [10 follower profiles](../examples/export-followers/README.md), [5 people-search results](../examples/find-creators/README.md), or [a small engagement export](../examples/collect-post-engagement/README.md). The [catalog](../catalog/README.md) explains the other tasks.
@@ -15,6 +19,8 @@ https://mcp.apify.com/?tools=fetch-actor-details,call-actor
 ```
 
 The connection uses Streamable HTTP. Complete the Apify OAuth sign-in in your client. If you already installed the official Apify plugin, reuse its connection when it exposes `fetch-actor-details`, `call-actor`, and the run/result tools.
+
+For integrations that use a token, follow [token creation and configuration](apify-account-and-auth.md#3-create-a-token-when-your-integration-needs-one). CLI users can use the [browser login](apify-account-and-auth.md#optional-sign-in-with-apify-cli).
 
 ## Optional: add the research Skill
 
