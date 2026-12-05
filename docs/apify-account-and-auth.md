@@ -25,7 +25,7 @@ The guide and Skill are open source. Actor usage is billed under the selected Ac
 
 This is the recommended route for the project's agent examples.
 
-1. Follow the [Claude Code](clients/claude-code.md) or [Codex](clients/codex.md) connection steps. For another client, use [Apify's client configurator](https://mcp.apify.com/).
+1. Choose your [client's connection guide](clients/README.md). Guides cover Codex, Claude Code, Cursor/Grok Build, VS Code/Copilot, Claude Desktop, and ChatGPT web, with access conditions. For another client, use [Apify's client configurator](https://mcp.apify.com/).
 2. Connect this server:
 
    ```text

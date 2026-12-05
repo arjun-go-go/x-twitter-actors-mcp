@@ -6,7 +6,7 @@
 
 **[在 Apify 试跑](#从一个小样例开始) · [在 Agent 中使用](docs/getting-started.md)**
 
-[English](README.md) · [注册与授权](docs/apify-account-and-auth.zh-CN.md) · [全部工具目录](catalog/README.md)
+[English](README.md) · [注册与授权](docs/apify-account-and-auth.zh-CN.md) · [客户端指南](docs/clients/README.md) · [FAQ 与费用](docs/faq.md) · [全部工具目录](catalog/README.md)
 
 ## 真实结果预览
 
@@ -26,6 +26,15 @@
 
 [查看 Codex 实际执行示例](examples/agent-people-search/README.md)：只给出搜索目标，由 Codex 读取 Skill、选择 People Search、查看 Schema 与价格、执行一次查询、读取 Dataset，最后导出 3 条真实资料的 [CSV](examples/agent-people-search/creators.csv) 和 [JSON](examples/agent-people-search/creators.json)。示例附有实际提示词、工具调用、Run ID 和耗时。
 
+### 从数据到交付文件
+
+| 目标 | 已生成的真实样例 | 完整流程 |
+| --- | --- | --- |
+| 创作者／研究账号清单 | [5 个账号的报告](workflows/creator-research/report.md) 与 [CSV](workflows/creator-research/shortlist.csv) | [研究清单流程](workflows/creator-research/README.md) |
+| 推文传播参与者报告 | [转推／引用报告](workflows/campaign-propagation/report.md) 与 [去重 CSV](workflows/campaign-propagation/participants.csv) | [传播报告流程](workflows/campaign-propagation/README.md) |
+
+这两个流程复用现有真实数据。运行 `python workflows/build_sample_reports.py` 可重新生成样例文件，无需新增 Actor 运行。需要实时数据时，按流程中的提示词在自己的 Apify 账号下采集。
+
 ## 从一个小样例开始
 
 | 目标 | 示例 | 在 Apify 试跑 |
@@ -44,7 +53,7 @@ Email Lookup 链接打开 Actor 页面，开始运行时可使用示例中的演
 ## 使用方法
 
 1. 先[注册或登录 Apify](https://console.apify.com/sign-up)，查看所选 Actor 的价格。远程 MCP 快速开始使用 OAuth 浏览器授权；其他接法是否需要 Token，见[注册与授权指南](docs/apify-account-and-auth.zh-CN.md)。
-2. 按 [Claude Code](docs/clients/claude-code.md) 或 [Codex](docs/clients/codex.md) 指南连接 Apify，并完成授权。
+2. 从[客户端指南](docs/clients/README.md)选择 Codex、Claude Code、Cursor／Grok Build、VS Code／Copilot、Claude Desktop 或 ChatGPT web，按适用条件连接并授权。指南区分实际运行验证与官方文档核对。
 3. 可选安装入口 Skill：
 
 ```bash
@@ -66,6 +75,8 @@ arjun_code/x-twitter-followers-followings-scraper，
 仓库由这些 Actors 的开发者 Arjun 维护。指南和 Skill 开源；Actor 在你自己的 Apify 账号下运行，并按对应页面的当前规则收费。可能包含启动费和结果费。示例无需提供 X 登录 Cookie 或官方 X API Key。
 
 示例是注明采集时间的真实结果片段。X 当前可返回的数据可能少于页面总计数。没有结果、部分结果和错误，应保留 Actor 返回的状态与提示。
+
+[费用算例](docs/pricing.md)按 2026 年 12 月 5 日核对的 FREE 层级事件价格计算，并注明启动事件与结果数量假设；金额为算例，不是固定报价。[FAQ](docs/faq.md)说明 MCP 与 Skill 的区别、授权、无结果处理和 Dataset 读取方法。
 
 账户与受众、帖子内容、互动核验、社群、Lists 和监控等完整能力见 [目录](catalog/README.md)。本版的真实 MCP 调用记录见 [示例记录](docs/example-runs.md)。
 

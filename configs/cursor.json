@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "x-twitter-data": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor"
+    }
+  }
+}

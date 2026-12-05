@@ -43,3 +43,11 @@ Five existing Tasks were verified as public on 2026-12-05, including their prese
 These preset inputs can differ from the recorded examples. Review the input and current Actor pricing before starting a Task under your account.
 
 Run and Console links follow Apify access permissions. The sample JSON, CSV, selected field names, timestamps, and run summaries are readable directly in this repository.
+
+## Derived workflow reports
+
+The [creator/account research report](../workflows/creator-research/README.md) derives its five-account shortlist from People Search run `mR1aHmpG5f5WzmPRR`. The [post propagation report](../workflows/campaign-propagation/README.md) derives its ten-account participant list from retweeter/quote run `1SzukgXcycnCCaSvF`.
+
+Both reports were generated locally with `python workflows/build_sample_reports.py`. Their CSV, Markdown report, input, and `sources.json` are checked in. This processing started **zero new Actor runs**. These are local processing records, separate from the real Codex agent session above.
+
+Additional client guides were checked against official documentation on December 5. They are marked as documentation checks, not additional client execution tests. The [client index](clients/README.md) summarizes the evidence.

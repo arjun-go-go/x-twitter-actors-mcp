@@ -1,0 +1,11 @@
+{
+  "actor": "arjun_code/x-twitter-retweeters-scraper",
+  "run_id": "1SzukgXcycnCCaSvF",
+  "dataset_id": "qPvZUE1cdVhA1iUbq",
+  "collected_at": "2026-12-05T07:57:29.400Z",
+  "source_json": "../../examples/collect-post-engagement/result.sample.json",
+  "run_record": "../../examples/collect-post-engagement/run-summary.json",
+  "source_rows": 10,
+  "new_actor_runs_for_report": 0,
+  "processing": "Derived locally from the source sample; source values are preserved."
+}

@@ -1,0 +1,183 @@
+{
+  "checked_on": "2026-12-05",
+  "currency": "USD",
+  "tier": "FREE",
+  "basis": "Actor pricing returned by official Apify MCP fetch-actor-details on the checked date",
+  "calculation_type": "Actor event subtotal estimates; not invoice amounts",
+  "assumptions": [
+    "One Actor start event per example; memory can change the start-event count.",
+    "Result-event counts are the stated hypothetical successful/completed counts.",
+    "AI-client usage is separate."
+  ],
+  "actor_rates": [
+    {
+      "actor": "arjun_code/x-twitter-people-search-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-people-search-scraper/pricing",
+      "events_at_free_tier": [
+        {
+          "title": "Actor Start",
+          "price_usd": "0.00005"
+        },
+        {
+          "title": "X user profile",
+          "price_usd": "0.0005"
+        }
+      ]
+    },
+    {
+      "actor": "arjun_code/x-twitter-retweeters-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-retweeters-scraper/pricing",
+      "events_at_free_tier": [
+        {
+          "title": "Actor Start",
+          "price_usd": "0.00005"
+        },
+        {
+          "title": "Retweeter profile",
+          "price_usd": "0.0005"
+        },
+        {
+          "title": "Quote-tweet author",
+          "price_usd": "0.001"
+        }
+      ]
+    },
+    {
+      "actor": "arjun_code/x-twitter-account-origin-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-account-origin-scraper/pricing",
+      "events_at_free_tier": [
+        {
+          "title": "Account lookup completed",
+          "price_usd": "0.0005"
+        },
+        {
+          "title": "Actor Start",
+          "price_usd": "0.00005"
+        }
+      ]
+    },
+    {
+      "actor": "arjun_code/x-twitter-replies-scraper",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-replies-scraper/pricing",
+      "events_at_free_tier": [
+        {
+          "title": "Actor Start",
+          "price_usd": "0.00005"
+        },
+        {
+          "title": "Reply result",
+          "price_usd": "0.00035"
+        }
+      ]
+    },
+    {
+      "actor": "arjun_code/x-twitter-email-lookup",
+      "pricing_url": "https://apify.com/arjun_code/x-twitter-email-lookup/pricing",
+      "events_at_free_tier": [
+        {
+          "title": "Matched X profile result",
+          "price_usd": "0.0035"
+        },
+        {
+          "title": "Actor Start",
+          "price_usd": "0.00005"
+        },
+        {
+          "title": "Completed lookup with no match",
+          "price_usd": "0.0004"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example": "Find 5 accounts",
+      "actor": "arjun_code/x-twitter-people-search-scraper",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "X user profile",
+          "count": 5,
+          "unit_price_usd": "0.0005"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00255"
+    },
+    {
+      "example": "5 retweeters and 5 quote authors",
+      "actor": "arjun_code/x-twitter-retweeters-scraper",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "Retweeter profile",
+          "count": 5,
+          "unit_price_usd": "0.0005"
+        },
+        {
+          "title": "Quote-tweet author",
+          "count": 5,
+          "unit_price_usd": "0.001"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00755"
+    },
+    {
+      "example": "Read 1 account origin",
+      "actor": "arjun_code/x-twitter-account-origin-scraper",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "Account lookup completed",
+          "count": 1,
+          "unit_price_usd": "0.0005"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00055"
+    },
+    {
+      "example": "Save 20 replies",
+      "actor": "arjun_code/x-twitter-replies-scraper",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "Reply result",
+          "count": 20,
+          "unit_price_usd": "0.00035"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00705"
+    },
+    {
+      "example": "1 completed email lookup with no match",
+      "actor": "arjun_code/x-twitter-email-lookup",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "Completed lookup with no match",
+          "count": 1,
+          "unit_price_usd": "0.0004"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00045"
+    },
+    {
+      "example": "1 successfully matched profile",
+      "actor": "arjun_code/x-twitter-email-lookup",
+      "assumed_start_events": 1,
+      "events": [
+        {
+          "title": "Matched X profile result",
+          "count": 1,
+          "unit_price_usd": "0.0035"
+        }
+      ],
+      "start_subtotal_usd": "0.00005",
+      "actor_event_subtotal_usd": "0.00355"
+    }
+  ]
+}

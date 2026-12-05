@@ -25,7 +25,7 @@
 
 这是本项目 Agent 示例优先采用的方式。
 
-1. 按 [Claude Code](clients/claude-code.md) 或 [Codex](clients/codex.md) 指南添加连接。其他客户端可使用 [Apify 配置器](https://mcp.apify.com/)。
+1. 从[客户端指南](clients/README.md)选择 Codex、Claude Code、Cursor／Grok Build、VS Code／Copilot、Claude Desktop 或 ChatGPT web，按对应的适用条件添加连接。其他客户端可使用 [Apify 配置器](https://mcp.apify.com/)。
 2. MCP 地址为：
 
    ```text

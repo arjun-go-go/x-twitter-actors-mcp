@@ -1,0 +1,11 @@
+{
+  "actor": "arjun_code/x-twitter-people-search-scraper",
+  "run_id": "mR1aHmpG5f5WzmPRR",
+  "dataset_id": "raaJ5RxQ9U52EVUf2",
+  "collected_at": "2026-12-05T07:57:29.066Z",
+  "source_json": "../../examples/find-creators/result.sample.json",
+  "run_record": "../../examples/find-creators/run-summary.json",
+  "source_rows": 5,
+  "new_actor_runs_for_report": 0,
+  "processing": "Derived locally from the source sample; source values are preserved."
+}

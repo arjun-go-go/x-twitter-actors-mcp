@@ -14,7 +14,7 @@ Several examples link to existing public Tasks with editable inputs. You can als
 
 ## Connect and authorize
 
-Use the [Claude Code guide](clients/claude-code.md) or [Codex guide](clients/codex.md). For another MCP client, use [Apify's configurator](https://mcp.apify.com/).
+Choose a [client guide](clients/README.md): Codex, Claude Code, Cursor/Grok Build, VS Code/Copilot, Claude Desktop, or ChatGPT web. Each guide states its setup and access conditions. For another MCP client, use [Apify's configurator](https://mcp.apify.com/).
 
 ```text
 https://mcp.apify.com/?tools=fetch-actor-details,call-actor
@@ -50,6 +50,12 @@ The examples' `maxTotalChargeUsd` is a selected pay-per-event run limit, not a q
 A `SUCCEEDED` run can contain business-status rows. Check their `status` and `message` rather than assuming every row is a matching profile or post. Read partial and empty results as the Actor reports them. Reuse the same dataset for further formatting or analysis.
 
 These guides describe batch runs. A Server Actor's HTTP interface can use different parameters, so use the documented batch path for these example JSON inputs.
+
+## Turn the data into a deliverable
+
+Follow the [creator/account research workflow](../workflows/creator-research/README.md) or [post propagation workflow](../workflows/campaign-propagation/README.md). Completed CSV/report files and a local sample builder are included; rebuilding the checked-in samples starts no Actor runs.
+
+For connection questions, result statuses, and expected charges, see the [FAQ](faq.md) and [dated cost calculations](pricing.md).
 
 ## Sources
 

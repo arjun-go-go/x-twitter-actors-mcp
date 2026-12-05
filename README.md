@@ -6,7 +6,7 @@ Export followers, find creators, collect retweeters and quotes, explore Communit
 
 **[Try on Apify](#choose-a-task) · [Use with an AI agent](docs/getting-started.md)**
 
-[Create an Apify account](docs/apify-account-and-auth.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)
+[Create an Apify account](docs/apify-account-and-auth.md) · [Client guides](docs/clients/README.md) · [FAQ & costs](docs/faq.md) · [Browse all 24 Actors](catalog/README.md) · [中文](README.zh-CN.md)
 
 > Disclosure: these Actors are published by Arjun (`arjun_code`). The guide and Skill are open source; Actor runs use your own Apify account and each Actor's current pricing. Start with a small sample and check the pricing page. You do not need to provide X login cookies or an official X API key for these examples.
 
@@ -27,6 +27,15 @@ The sample files record a particular collection time. Live results can change. T
 ### From a request to a CSV, with a real agent
 
 In the [recorded Codex example](examples/agent-people-search/README.md), the request named a goal, not an Actor. Codex read the Skill, selected People Search, inspected its schema and pricing, ran one small query, read the dataset, and exported 3 profiles as [CSV](examples/agent-people-search/creators.csv) and [JSON](examples/agent-people-search/creators.json). The example includes the actual prompt, tool calls, run ID, and timings.
+
+### See a completed deliverable
+
+| Goal | Completed output | Follow the workflow |
+| --- | --- | --- |
+| Build a creator/account research shortlist | [Five-account report](workflows/creator-research/report.md) and [CSV](workflows/creator-research/shortlist.csv) | [Research workflow](workflows/creator-research/README.md) |
+| Review a post's retweeters and quote authors | [Participant report](workflows/campaign-propagation/report.md) and [deduplicated CSV](workflows/campaign-propagation/participants.csv) | [Propagation workflow](workflows/campaign-propagation/README.md) |
+
+Both use the existing real samples. Rebuild them with `python workflows/build_sample_reports.py`; the local rebuild starts no Actor runs. Each workflow also includes a prompt for a fresh collection in your own account.
 
 ## Choose a task
 
@@ -59,7 +68,7 @@ https://mcp.apify.com/?tools=fetch-actor-details,call-actor
 
 This tool selection exposes Actor details and batch runs, plus Apify's automatically added run/result helpers. If you already use the official Apify plugin with those tools, reuse that connection.
 
-Follow the instructions for [Claude Code](docs/clients/claude-code.md) or [Codex](docs/clients/codex.md). For other clients, use [Apify's current client configurator](https://mcp.apify.com/) and the same prompts.
+Choose a [client guide](docs/clients/README.md): [Codex](docs/clients/codex.md), [Claude Code](docs/clients/claude-code.md), [Cursor / Grok Build](docs/clients/cursor.md), [VS Code / Copilot](docs/clients/vscode-copilot.md), [Claude Desktop](docs/clients/claude-desktop.md), or [ChatGPT web](docs/clients/chatgpt.md). The guides identify applicable access conditions and which paths were actually exercised.
 
 ### 3. Install the optional research Skill
 
@@ -102,7 +111,7 @@ You can also use the [exact JSON input and MCP calls](examples/export-followers/
 - Report the Actor's status and message for empty, partial, or failed results. Missing values and unavailable data are not automatically zeros.
 - Reuse an existing dataset for sorting, formatting, and summaries. Request a new run when fresh data or different collection inputs are needed.
 
-See [getting started](docs/getting-started.md) and [recorded example runs](docs/example-runs.md).
+See [getting started](docs/getting-started.md), [FAQ](docs/faq.md), [dated cost calculations](docs/pricing.md), and [recorded example runs](docs/example-runs.md).
 
 ## More resources
 

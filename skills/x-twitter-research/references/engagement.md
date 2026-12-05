@@ -70,3 +70,5 @@ Input names: `tweet`, `accounts`.
 ## Choosing and interpreting results
 
 Retweeters exports a list of available participants. Retweet Checker checks specified accounts. Replies and Reply Checker have the corresponding distinction. Quote-post metrics describe the quote itself, not the source post.
+
+For a deduplicated CSV and source-linked report, follow the [post propagation workflow](https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/workflows/campaign-propagation). Its account and overlap counts describe the retrieved export; follower totals are not a reach estimate. Reuse a completed Dataset for the report.

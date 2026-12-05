@@ -23,6 +23,8 @@ Small starting input:
 }
 ```
 
+For a CSV and source-linked review memo, follow the [creator/account research workflow](https://github.com/arjun-go-go/x-twitter-actors-mcp/tree/main/workflows/creator-research). It separates collected profile values from review guidance and preserves the Run/Dataset IDs.
+
 ## X (Twitter) Similar Accounts Finder — No Login
 
 Actor: `arjun_code/x-twitter-similar-accounts-finder`
